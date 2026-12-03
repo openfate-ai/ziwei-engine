@@ -1,0 +1,432 @@
+{
+  "id": "2000-08-16T04:30:00+08:00/female",
+  "chart": {
+    "lunar": {
+      "year": 2000,
+      "month": 7,
+      "day": 17,
+      "isLeap": false
+    },
+    "life": 4,
+    "body": 8,
+    "bureau": "木三局",
+    "palaces": [
+      {
+        "name": "財帛",
+        "branch": "寅",
+        "stars": [
+          "武曲",
+          "天相"
+        ],
+        "changes": [
+          "武曲化權"
+        ],
+        "ages": [
+          43,
+          52
+        ],
+        "opposite": 6,
+        "trines": [
+          4,
+          8
+        ]
+      },
+      {
+        "name": "子女",
+        "branch": "卯",
+        "stars": [
+          "太陽",
+          "天梁"
+        ],
+        "changes": [
+          "太陽化祿"
+        ],
+        "ages": [
+          33,
+          42
+        ],
+        "opposite": 7,
+        "trines": [
+          5,
+          9
+        ]
+      },
+      {
+        "name": "夫妻",
+        "branch": "辰",
+        "stars": [
+          "七殺"
+        ],
+        "changes": [],
+        "ages": [
+          23,
+          32
+        ],
+        "opposite": 8,
+        "trines": [
+          6,
+          10
+        ]
+      },
+      {
+        "name": "兄弟",
+        "branch": "巳",
+        "stars": [
+          "天機"
+        ],
+        "changes": [],
+        "ages": [
+          13,
+          22
+        ],
+        "opposite": 9,
+        "trines": [
+          7,
+          11
+        ]
+      },
+      {
+        "name": "命宮",
+        "branch": "午",
+        "stars": [
+          "紫微"
+        ],
+        "changes": [],
+        "ages": [
+          3,
+          12
+        ],
+        "opposite": 10,
+        "trines": [
+          8,
+          0
+        ]
+      },
+      {
+        "name": "父母",
+        "branch": "未",
+        "stars": [],
+        "changes": [],
+        "ages": [
+          113,
+          122
+        ],
+        "opposite": 11,
+        "trines": [
+          9,
+          1
+        ]
+      },
+      {
+        "name": "福德",
+        "branch": "申",
+        "stars": [
+          "破軍"
+        ],
+        "changes": [],
+        "ages": [
+          103,
+          112
+        ],
+        "opposite": 0,
+        "trines": [
+          10,
+          2
+        ]
+      },
+      {
+        "name": "田宅",
+        "branch": "酉",
+        "stars": [],
+        "changes": [],
+        "ages": [
+          93,
+          102
+        ],
+        "opposite": 1,
+        "trines": [
+          11,
+          3
+        ]
+      },
+      {
+        "name": "官祿",
+        "branch": "戌",
+        "stars": [
+          "廉貞",
+          "天府"
+        ],
+        "changes": [],
+        "ages": [
+          83,
+          92
+        ],
+        "opposite": 2,
+        "trines": [
+          0,
+          4
+        ]
+      },
+      {
+        "name": "僕役",
+        "branch": "亥",
+        "stars": [
+          "太陰"
+        ],
+        "changes": [
+          "太陰化科"
+        ],
+        "ages": [
+          73,
+          82
+        ],
+        "opposite": 3,
+        "trines": [
+          1,
+          5
+        ]
+      },
+      {
+        "name": "遷移",
+        "branch": "子",
+        "stars": [
+          "貪狼"
+        ],
+        "changes": [],
+        "ages": [
+          63,
+          72
+        ],
+        "opposite": 4,
+        "trines": [
+          2,
+          6
+        ]
+      },
+      {
+        "name": "疾厄",
+        "branch": "丑",
+        "stars": [
+          "天同",
+          "巨門"
+        ],
+        "changes": [
+          "天同化忌"
+        ],
+        "ages": [
+          53,
+          62
+        ],
+        "opposite": 5,
+        "trines": [
+          3,
+          7
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "life",
+      "title": "命宮｜你習慣怎麼開局",
+      "rule": "zw.life.seat.紫微",
+      "text": "新任務沒人分工時，你通常先做哪件事？午位坐紫微。按紫微的取象，看誰能把分散的人聚在一起。順著三方看到戌位的官祿，可以把兩宮對著讀。先約大家決定第一步，之後聽聽誰原本有不同打算。",
+      "refs": [
+        "/palaces/4/name",
+        "/palaces/4/branch",
+        "/palaces/4/stars",
+        "/palaces/4/opposite",
+        "/palaces/10/name",
+        "/palaces/10/stars",
+        "/palaces/4/trines/0",
+        "/palaces/8/name",
+        "/palaces/8/branch"
+      ]
+    },
+    {
+      "id": "siblings",
+      "title": "兄弟宮｜同輩怎麼分擔",
+      "rule": "zw.siblings.seat.天機",
+      "text": "同輩要一起照顧家裡或合辦一件事，誰先把話挑明？巳位坐天機。按天機的取象，留意事情改變時還有哪些走法。順著三方看到酉位的田宅，可以把兩宮對著讀。如果兩個人都說「我可以」，再問一句各自能做到什麼時候。",
+      "refs": [
+        "/palaces/3/name",
+        "/palaces/3/branch",
+        "/palaces/3/stars",
+        "/palaces/3/opposite",
+        "/palaces/9/name",
+        "/palaces/9/stars",
+        "/palaces/3/trines/0",
+        "/palaces/7/name",
+        "/palaces/7/branch"
+      ]
+    },
+    {
+      "id": "partnership",
+      "title": "夫妻宮｜兩個人怎麼談約定",
+      "rule": "zw.partnership.seat.七殺",
+      "text": "關係走到要一起做決定時，彼此最需要先談清楚什麼？辰位坐七殺。按七殺的取象，看局面還不明朗時，誰願意先承擔決定。順著三方看到申位的福德，可以把兩宮對著讀。下次安排共同假日，可以各提一個堅持，再輪流決定一件事。",
+      "refs": [
+        "/palaces/2/name",
+        "/palaces/2/branch",
+        "/palaces/2/stars",
+        "/palaces/2/opposite",
+        "/palaces/8/name",
+        "/palaces/8/stars",
+        "/palaces/2/trines/0",
+        "/palaces/6/name",
+        "/palaces/6/branch"
+      ]
+    },
+    {
+      "id": "mentoring",
+      "title": "子女宮｜怎麼把經驗交給晚輩",
+      "rule": "zw.mentoring.seat.太陽+天梁.change",
+      "text": "帶晚輩或新手時，哪一步適合交給對方親手試？卯位坐太陽、天梁。按太陽的取象，留意誰願意把自己的做法示範給別人看。本宮還見太陽化祿。示範一次就把工具交出去，約好什麼情況下才由你接手。",
+      "refs": [
+        "/palaces/1/name",
+        "/palaces/1/branch",
+        "/palaces/1/stars",
+        "/palaces/1/opposite",
+        "/palaces/7/name",
+        "/palaces/7/stars",
+        "/palaces/1/changes"
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "財帛宮｜手上的錢如何安排",
+      "rule": "zw.resources.seat.武曲+天相.change",
+      "text": "遇到原本沒排進預算的開銷，你會怎麼挪？寅位坐武曲、天相。按武曲的取象，先盤點手上的時間、錢與工具。本宮還見武曲化權。算算固定支出之後還有多少可調度，替最常超支的一項設提醒。",
+      "refs": [
+        "/palaces/0/name",
+        "/palaces/0/branch",
+        "/palaces/0/stars",
+        "/palaces/0/opposite",
+        "/palaces/6/name",
+        "/palaces/6/stars",
+        "/palaces/0/changes"
+      ]
+    },
+    {
+      "id": "rhythm",
+      "title": "疾厄宮｜忙起來怎麼留餘裕",
+      "rule": "zw.rhythm.seat.天同+巨門.change",
+      "text": "事情一趕，哪一段原本留給自己的時間最先被挪走？丑位坐天同、巨門。按天同的取象，從相處起來舒服的條件入手。本宮還見天同化忌。找一個能自在說「今天先到這裡」的場合，試著把那句話用到別處。",
+      "refs": [
+        "/palaces/11/name",
+        "/palaces/11/branch",
+        "/palaces/11/stars",
+        "/palaces/11/opposite",
+        "/palaces/5/name",
+        "/palaces/5/stars",
+        "/palaces/11/changes"
+      ]
+    },
+    {
+      "id": "away",
+      "title": "遷移宮｜換個環境會露出哪一面",
+      "rule": "zw.away.seat.貪狼",
+      "text": "到陌生場合，你靠什麼找到自己的位置？子位坐貪狼。按貪狼的取象，看興趣和交情怎麼把人帶進新場合。順著三方看到辰位的夫妻，可以把兩宮對著讀。先從一個聊得來的人開始，請他介紹一個你原本不會認識的人。",
+      "refs": [
+        "/palaces/10/name",
+        "/palaces/10/branch",
+        "/palaces/10/stars",
+        "/palaces/10/opposite",
+        "/palaces/4/name",
+        "/palaces/4/stars",
+        "/palaces/10/trines/0",
+        "/palaces/2/name",
+        "/palaces/2/branch"
+      ]
+    },
+    {
+      "id": "allies",
+      "title": "交友宮｜誰適合一起做事",
+      "rule": "zw.allies.seat.太陰.change",
+      "text": "從認識到合作，什麼細節最能看出彼此合不合拍？亥位坐太陰。按太陰的取象，留意那些有人默默照顧、卻很少被提起的細節。本宮還見太陰化科。先約好工具、時間由誰準備，做一次就知道分工是否合用。",
+      "refs": [
+        "/palaces/9/name",
+        "/palaces/9/branch",
+        "/palaces/9/stars",
+        "/palaces/9/opposite",
+        "/palaces/3/name",
+        "/palaces/3/stars",
+        "/palaces/9/changes"
+      ]
+    },
+    {
+      "id": "work",
+      "title": "官祿宮｜工作裡最常接下什麼責任",
+      "rule": "zw.work.seat.廉貞+天府",
+      "text": "回頭看最近完成的案子，哪個環節最需要你出手？戌位坐廉貞、天府。按廉貞的取象，從規矩與人情碰在一起的地方讀起。同坐的天府則提醒你，找出一項值得留下的安排，也記下維持它要花的心力。留下當時用來判斷的兩個依據，讓下一位接手的人也能理解。",
+      "refs": [
+        "/palaces/8/name",
+        "/palaces/8/branch",
+        "/palaces/8/stars",
+        "/palaces/8/opposite",
+        "/palaces/2/name",
+        "/palaces/2/stars"
+      ]
+    },
+    {
+      "id": "home",
+      "title": "田宅宮｜什麼安排讓人住得下來",
+      "rule": "zw.home.borrow.太陽+天梁",
+      "text": "一個住處要怎麼安排，才合你每天的作息？酉位本宮無主星，這裡借對宮子女的太陽、天梁來讀。按太陽的取象，留意誰願意把自己的做法示範給別人看。同坐的天梁則提醒你，先商量哪件事需要幫忙，以及做到哪裡就交回去。挑家裡最常卡住動線的一處，先移動一件東西試用一週。",
+      "refs": [
+        "/palaces/7/name",
+        "/palaces/7/branch",
+        "/palaces/7/stars",
+        "/palaces/7/opposite",
+        "/palaces/1/name",
+        "/palaces/1/stars"
+      ]
+    },
+    {
+      "id": "rest",
+      "title": "福德宮｜什麼休息真的讓你回過神",
+      "rule": "zw.rest.seat.破軍",
+      "text": "空出一個下午，你怎麼知道自己有歇到？申位坐破軍。按破軍的取象，留意舊做法在哪個環節已經行不通。順著三方看到子位的遷移，可以把兩宮對著讀。試一次自己選起點和終點的短活動，結束後看看還想不想繼續。",
+      "refs": [
+        "/palaces/6/name",
+        "/palaces/6/branch",
+        "/palaces/6/stars",
+        "/palaces/6/opposite",
+        "/palaces/0/name",
+        "/palaces/0/stars",
+        "/palaces/6/trines/0",
+        "/palaces/10/name",
+        "/palaces/10/branch"
+      ]
+    },
+    {
+      "id": "elders",
+      "title": "父母宮｜長輩的意見怎麼聽",
+      "rule": "zw.elders.borrow.天同+巨門",
+      "text": "碰到長輩或前輩的建議，怎麼留下有用的部分？未位本宮無主星，這裡借對宮疾厄的天同、巨門來讀。按天同的取象，從相處起來舒服的條件入手。同坐的巨門則提醒你，用自己的話重說一次約定，請對方指出兩人理解不同的地方。找個雙方都從容的時間，互換一段各自第一次遇到這件事的經驗。",
+      "refs": [
+        "/palaces/5/name",
+        "/palaces/5/branch",
+        "/palaces/5/stars",
+        "/palaces/5/opposite",
+        "/palaces/11/name",
+        "/palaces/11/stars"
+      ]
+    },
+    {
+      "id": "life-body",
+      "title": "命身合讀｜把想法放回生活",
+      "rule": "zw.life-body.apart.官祿",
+      "text": "命宮在午，身宮落戌位的官祿。命宮讀起手的習慣，身宮借官祿的題目看你把力氣花在哪裡。各找一件最近做過的事，看看兩處可不可以用同一個例子說明。這張木三局盤在身宮所列的大限是虛歲83到92歲；這是盤上的十年區段，用來定位宮位。",
+      "refs": [
+        "/life",
+        "/body",
+        "/bureau",
+        "/palaces/4/branch",
+        "/palaces/8/branch",
+        "/palaces/8/name",
+        "/palaces/8/ages"
+      ]
+    }
+  ]
+}

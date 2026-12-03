@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#205947" />
+    <title>紫微斗數命盤庫 · OpenFate</title>
+    <meta
+      name="description"
+      content="查閱 1900 年起的紫微斗數命盤庫。每張盤有十三章繁體中文解讀，可核對盤面依據並下載整年資料。"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="reader.js"></script>
+  </head>
+  <body class="ziwei">
+    <a class="skip" href="#picker">跳到命盤查詢</a>
+    <header>
+      <a class="wordmark" href="./">OpenFate <small>命盤典藏</small></a
+      ><a href="https://github.com/openfate-ai/ziwei-engine">GitHub 原始碼</a>
+    </header>
+    <main>
+      <section class="mast">
+        <h1>紫微斗數命盤庫</h1>
+        <p>
+          同一天，早一個時辰，命宮就可能換一顆主星。選一張盤，從命宮讀到身宮，再翻開每一章的安星依據。
+        </p>
+        <div class="metrics">
+          <span><strong>1,111,872</strong>筆命盤樣本</span><span><strong>13</strong>章／盤</span
+          ><span><strong>1900–2026</strong>年</span>
+        </div>
+      </section>
+      <section class="panel" aria-label="命盤選讀">
+        <form class="form" id="picker">
+          <label
+            >公曆日期<input
+              id="date"
+              type="date"
+              required
+              min="1900-01-31"
+              max="2026-12-03" /></label
+          ><label>出生時刻<select id="hour"></select></label
+          ><label
+            >傳統排盤性別<select id="gender">
+              <option value="female">女盤</option>
+              <option value="male">男盤</option>
+            </select></label
+          ><button class="go" type="submit">打開這張盤</button>
+        </form>
+        <p class="setting">UTC+8 民用鐘面 · 每兩小時一筆 · 中州派安星，閏月分上下半月</p>
+        <p id="status" class="status" role="alert"></p>
+        <noscript>請開啟 JavaScript 讀盤，或用頁尾的年度下載連結閱讀 JSON Lines 全文。</noscript>
+        <article id="book" hidden>
+          <div class="charthead">
+            <h2 id="when"></h2>
+            <a
+              id="download"
+              href="https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0"
+              >下載這一年的成稿 ↓</a
+            >
+          </div>
+          <p id="facts" class="facts"></p>
+          <label class="chapter-select">選讀章節<select id="topic"></select></label>
+          <div class="reading">
+            <h3 id="title"></h3>
+            <p id="text" class="prose"></p>
+            <details>
+              <summary>核對這一章的盤面依據</summary>
+              <p>規則 <code id="rule"></code></p>
+              <dl id="evidence"></dl>
+            </details>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      OpenFate ·
+      <a href="https://github.com/openfate-ai/ziwei-engine/tree/main/corpus">重製與署名</a> ·
+      <a href="https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0"
+        >下載年度命盤</a
+      >
+      · <a href="LICENSES.txt">軟體授權</a>
+    </footer>
+  </body>
+</html>

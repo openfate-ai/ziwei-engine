@@ -1,8 +1,8 @@
 # OpenFate 紫微斗數引擎
 
-用 Node.js 在本機排紫微斗數本命盤。**十二宮、十四主星、生年四化、三方四正**都能查到星曜所在的宮位。開放資料收錄 **8,784 筆**固定時刻樣本，每筆都能重排。
+在 **1,111,872 筆紫微命盤樣本**裡，找一張盤，看它的命宮坐哪顆星。每張盤有 **13 章繁體中文解讀**，從十二宮讀到命身合參，全庫共 **14,454,336 章**。讀到空宮可以翻對宮，讀到生年四化可以查是哪顆星。
 
-[English](README.en.md) · [十二宮讀盤課](docs/palaces.md) · [兩張完整命盤](examples/) · [下載年度索引](data/2024.jsonl.gz) · [OpenFate MCP](https://github.com/openfate-ai/openfate-mcp#tools)
+[線上讀一張盤](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life) · [下載 127 個年度成稿](https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0) · [十二宮讀盤課](docs/palaces.md) · [判讀原始碼](src/readings.cjs) · [English](README.en.md)
 
 <picture>
   <source media="(max-width: 670px)" srcset="docs/chart-small.webp">
@@ -20,13 +20,19 @@
 
 打開第一張的 `palaces[4]`，可以找到紫微，再沿著 `opposite` 讀遷移宮。四化也各附 JSON Pointer，可以從「化權」直接查到哪一宮、哪一顆星。[寅時原盤](examples/yin.json) · [卯時原盤](examples/mao.json) · [按步驟對讀](docs/method.md)
 
+## 從一章解讀查回命盤
+
+2000 年 8 月 16 日女盤，04:30 的命宮在午、坐紫微，06:30 移到巳、坐天相。打開兩張盤的命宮章，看看前者談誰能作決定，後者怎麼讀雙方的條件。展開「盤面依據」便能查到主星、地支與規則。[讀 04:30](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life) · [讀 06:30](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=6&gender=female&chapter=life)
+
+資料涵蓋 **1900-01-31 至 2026-12-03**。每天取十二個時辰，各排女、男兩種傳統行運方向。每行 JSON 都存有 13 章全文、規則和盤面引用。你可以取用一章，也可以改寫公開規則後重製自己的版本。[下載與重製方法](corpus/) · [完整單盤範例](examples/reading.json)
+
 ## 在本機排一張盤
 
 已有 Node.js 20 或更新版本，可以把 SDK 裝進自己的專案。
 
 ```sh
-curl -fLO https://github.com/openfate-ai/ziwei-engine/releases/download/v0.1.2/openfate-ziwei-engine-0.1.2.tgz
-npm install ./openfate-ziwei-engine-0.1.2.tgz
+curl -fLO https://github.com/openfate-ai/ziwei-engine/releases/download/v0.2.0/openfate-ziwei-engine-0.2.0.tgz
+npm install ./openfate-ziwei-engine-0.2.0.tgz
 ```
 
 要查看下方範例與原始資料，可下載整個專案。
@@ -55,6 +61,7 @@ const { calculateZiweiChart, inspectZiweiPalace } = require('.');
 
 | 想查什麼 | 入口 |
 | --- | --- |
+| 產生全盤 13 章，核對成稿與盤面 |  `readZiweiChart(chart)`，MCP 提供 `read_ziwei_chapter` |
 | 十二宮的干支、主星、輔曜與大限歲數 | `calculateZiweiChart(input)` |
 | 某宮的三方、對宮與生年四化 | `inspectZiweiPalace(chart, index)`，宮位索引為 0 至 11 |
 | 批次重排同一組輸入 | `calculateZiweiCharts(inputs)`，每批 1 至 128 筆，依輸入順序回傳 |
@@ -62,11 +69,11 @@ const { calculateZiweiChart, inspectZiweiPalace } = require('.');
 
 ## 排盤採哪些約定？
 
-公開版安星採 iztro 2.5.8 的中州派算法，生年四化採該套件的預設四化表，年界取春節。輸入為 **1901 至 2099 年的公曆日期**，必須給出生鐘點與當時的 UTC 偏移。預設使用民用鐘面、23:00 換日，閏月分上下半月。
+公開版安星採 iztro 2.5.8 的中州派算法，生年四化採該套件的預設四化表，年界取春節。輸入為 **1900 年 1 月 31 日至 2099 年 12 月 31 日的公曆日期**，必須給出生鐘點與當時的 UTC 偏移。預設使用民用鐘面、23:00 換日，閏月分上下半月。
 
 要看真太陽時，把 `clock` 設為 `apparent-solar` 並提供東經為正的 `longitude`。回傳值會列出均時差、校正秒數、採用的鐘面和最後安星的日期。不同門派可從這些設定逐項對照。[計算約定與邊界](docs/method.md) · [排盤程式](src/chart.cjs) · [第三方來源](NOTICE.md)
 
-## 8,784 筆樣本怎麼算？
+## 2024 年的精簡索引
 
 2024 年有 366 天。每天從 00:30 到 22:30 取 12 個時刻，每個時刻各排女、男兩筆。壓縮檔存命身宮、命宮主星、四化位置和命宮大限。下載原始碼後可用 `npm run data` 重製全年。[下載 JSON Lines](data/2024.jsonl.gz) · [欄位與署名](data/README.md) · [筆數與 SHA-256](data/manifest.json)
 

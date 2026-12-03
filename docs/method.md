@@ -6,7 +6,7 @@ For the worked chart, count the lunar months forward from 寅 to 申, then count
 
 | Setting | Public contract |
 | --- | --- |
-| `datetime` | Gregorian civil clock, explicit signed UTC offset or Z, from 1901 to 2099. Provide the offset actually in force at birth, including DST. The SDK accepts a known instant and local wall clock. |
+| `datetime` | Gregorian civil clock, explicit signed UTC offset or Z, from 1900-01-31 through 2099-12-31. Provide the offset actually in force at birth, including DST. The SDK accepts a known instant and local wall clock. |
 | `clock` | `civil` uses the supplied wall clock. `apparent-solar` uses UTC plus four minutes per degree of east longitude plus the Meeus equation of time. The correction is rounded to the nearest second before selecting the hour. |
 | `dayBoundary` | At 23:xx, `zi-23` advances the placement date once. `midnight` keeps the date. Both map the late Zi hour to 子. |
 | `leapMonth` | `split-halves` follows iztro's split leap-month convention. `same-month` counts the whole intercalary month under its named month. |
