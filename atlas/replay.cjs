@@ -38,6 +38,26 @@ function examples(dir) {
     if (!cache.has(id)) cache.set(id, inputChart(sampleForId(id).input));
     return cache.get(id);
   };
+  const list = api.listZiweiPatterns || api.listWesternPatterns;
+  const catalog = list();
+  assert.deepEqual(
+    m.rules.map((r) => r.id),
+    catalog.map((r) => r.id),
+  );
+  for (const [i, r] of m.rules.entries())
+    for (const [key, value] of Object.entries(catalog[i]))
+      assert.deepEqual(r[key], value, r.id + ' ' + key);
+  assert.equal(
+    m.years.reduce((total, y) => total + y.charts, 0),
+    m.charts,
+  );
+  assert.equal(new Set(m.years.map((y) => y.year)).size, m.years.length);
+  assert.ok(
+    m.years.every(
+      (y, i) => y.year === Number(m.from.slice(0, 4)) + i && /^[0-9a-f]{64}$/.test(y.sha256),
+    ),
+  );
+  assert.equal(m.years.at(-1).year, Number(m.through.slice(0, 4)));
   for (const r of m.rules) {
     assert.equal(r.matched + r.miss + r.pending, m.charts);
     for (const [key, id] of Object.entries(r.examples)) {

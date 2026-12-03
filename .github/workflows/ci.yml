@@ -16,6 +16,9 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm test
       - run: npm run build
+      - name: Check all published pattern rules and representative charts
+        if: matrix.node == 22
+        run: node atlas/replay.cjs examples atlas
       - name: Verify the upstream placement runtime and license
         if: matrix.node == 22
         run: python3 scripts/prepare-iztro.py --verify
