@@ -1,3 +1,4 @@
 node_modules/
 *.tgz
 .DS_Store
+!vendor/iztro-2.5.8-openfate.1.tgz

@@ -25,7 +25,7 @@
 已有 Node.js 20 或更新版本，可以把 SDK 裝進自己的專案。
 
 ```sh
-npm install https://github.com/openfate-ai/ziwei-engine/releases/download/v0.1.0/openfate-ziwei-engine-0.1.0.tgz
+npm install https://github.com/openfate-ai/ziwei-engine/releases/download/v0.1.1/openfate-ziwei-engine-0.1.1.tgz
 ```
 
 要查看下方範例與原始資料，可下載整個專案。
