@@ -16,8 +16,7 @@
     "README.md",
     "README.en.md",
     "NOTICE.md",
-    "npm-shrinkwrap.json",
-    "vendor/iztro-2.5.8-openfate.1.tgz"
+    "npm-shrinkwrap.json"
   ],
   "license": "MIT",
   "author": "OpenFate",
@@ -37,15 +36,12 @@
   },
   "dependencies": {
     "@openfate/true-solar-time": "4.0.2",
-    "iztro": "file:vendor/iztro-2.5.8-openfate.1.tgz"
+    "iztro": "https://raw.githubusercontent.com/openfate-ai/ziwei-engine/10999ad4338b758b38475f156de27fac35fd6538/vendor/iztro-2.5.8-openfate.1.tgz"
   },
   "publishConfig": {
     "access": "public"
   },
   "devDependencies": {
     "typescript": "5.9.3"
-  },
-  "bundleDependencies": [
-    "iztro"
-  ]
+  }
 }
