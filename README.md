@@ -1,4 +1,28 @@
-# OpenFate 紫微斗數引擎
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="docs/figures/hero-zh-small-dark.webp">
+  <source media="(max-width: 700px)" srcset="docs/figures/hero-zh-small.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/hero-zh-dark.webp">
+  <img src="docs/figures/hero-zh.webp" width="100%" alt="OpenFate 紫微斗數引擎 v0.2.0。十二宮、十四主星、111 萬張命盤庫。">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/openfate-ai/ziwei-engine/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/openfate-ai/ziwei-engine?style=flat-square&label=release&labelColor=0e0e0d&color=eaeaea"></a>
+  <a href="https://github.com/openfate-ai/ziwei-engine/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/openfate-ai/ziwei-engine/ci.yml?branch=main&style=flat-square&label=tests&labelColor=0e0e0d&color=eaeaea"></a>
+  <a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
+  <a href="https://creativecommons.org/licenses/by/4.0/"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
+  <a href="https://openfate-ai.github.io/ziwei-engine/"><img alt="Online reader" src="https://img.shields.io/badge/reader-online-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
+</p>
+
+<p align="center"><a href="README.md">繁體中文</a>　·　<a href="README.zh-Hans.md">简体中文</a>　·　<a href="README.en.md">English</a></p>
+
+<p align="center"><em>安星算法、時制與判讀規則全部公開：可以查證，可以改寫，也可以重算整個命盤庫。</em></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="docs/figures/stats-zh-small-dark.webp">
+  <source media="(max-width: 700px)" srcset="docs/figures/stats-zh-small.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/stats-zh-dark.webp">
+  <img src="docs/figures/stats-zh.webp" width="100%" alt="1,111,872 張命盤樣本、14,454,336 章繁中解讀、14 顆主星與生年四化、1900 至 2026 年每天 24 筆。">
+</picture>
 
 在 **1,111,872 筆紫微命盤樣本**裡，找一張盤，看它的命宮坐哪顆星。每張盤有 **13 章繁體中文解讀**，從十二宮讀到命身合參，全庫共 **14,454,336 章**。讀到空宮可以翻對宮，讀到生年四化可以查是哪顆星。
 
@@ -80,3 +104,46 @@ const { calculateZiweiChart, inspectZiweiPalace } = require('.');
 2024 年有 366 天。每天從 00:30 到 22:30 取 12 個時刻，每個時刻各排女、男兩筆。壓縮檔存命身宮、命宮主星、四化位置和命宮大限。下載原始碼後可用 `npm run data` 重製全年。[下載 JSON Lines](data/2024.jsonl.gz) · [欄位與署名](data/README.md) · [筆數與 SHA-256](data/manifest.json)
 
 程式碼採 [MIT](LICENSE)，OpenFate 的年度索引與原創命例資料採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。勘誤時請附可公開的合成輸入、採用的時制，以及和你結果不同的宮位。[回報問題](https://github.com/openfate-ai/ziwei-engine/issues)
+
+## 資料集一覽
+
+| 版本 | 樣本 | 繁中解讀 | 年份 | 取樣方式 |
+| :-- | --: | --: | :-- | :-- |
+| **[成稿版 v1.0.0](https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0)** | **1,111,872** | **14,454,336 章** | 1900–2026 | 每天 12 時辰 × 女、男 |
+| [2024 精簡索引](data/) | 8,784 | — | 2024 | 每天 12 時刻 × 女、男 |
+| 變化 | ×126.6 倍 | 新增 | 1 年擴到 127 年 | 每天筆數相同 |
+
+## 更新紀錄
+
+| 日期 | 版本 | 內容 |
+| :-- | :-- | :-- |
+| 2026‑12‑03 | SDK v0.2.0 | 13 章繁中解讀，每章附規則分支與盤面引用；按命盤庫 ID 重現已發布章節；線上閱讀器 |
+| 2026‑12‑03 | 命盤庫 v1.0.0 | 1900–2026 年 1,111,872 張盤、14,454,336 章，按年分 127 份 |
+| 2026‑12‑03 | SDK v0.1.2 | 內附 iztro 2.5.8 原始安星程式與授權，其餘依賴改由 npm 安裝 |
+| 2026‑12‑03 | SDK v0.1.1 | 鎖定翻譯依賴，可逐檔核對 iztro 上游檔案 |
+| 2026‑12‑03 | SDK v0.1.0 | 第一版：十二宮、十四主星、生年四化與 2024 年 8,784 筆索引 |
+
+完整紀錄見 [Releases](https://github.com/openfate-ai/ziwei-engine/releases)。
+
+## 開源範圍
+
+| 在這個倉庫 | 留在 OpenFate.ai |
+| :-- | :-- |
+| 排盤引擎與判讀規則（MIT） | 付費完整報告 |
+| 命盤庫與原創解讀（CC BY 4.0） | AI 對話與問答 |
+| 線上閱讀器與十二宮讀盤課 | 帳號、點數與會員 |
+| 測試與重製命盤庫的腳本 | 八字等其他系統另有倉庫 |
+
+## 參與貢獻
+
+歡迎提 Issue 與 Pull Request。回報差異時請附出生日期時間與 UTC 偏移、時制（民用或真太陽時）、換日與閏月設定，以及和你結果不同的宮位或星曜。送出前請跑 `npm ci` 和 `npm test`。詳見 [CONTRIBUTING.md](CONTRIBUTING.md) · [行為準則](CODE_OF_CONDUCT.md)
+
+## 關於與聯絡
+
+**理念**　紫微斗數的每一步都該查得到：用哪一派安星、哪個時制、哪條規則讀出這一段。所以算法、規則和整個命盤庫都公開，任何人都能重排、挑錯、改寫。
+
+**技術組成**　JavaScript（CommonJS，附 TypeScript 宣告）· iztro 2.5.8 中州派安星 · true-solar-time 4.0.2 均時差 · GitHub Pages 靜態閱讀器 · [OpenFate MCP](https://github.com/openfate-ai/openfate-mcp)
+
+**相關倉庫**　[八字引擎](https://github.com/openfate-ai/bazi-engine) · [紫微引擎](https://github.com/openfate-ai/ziwei-engine) · [占星引擎](https://github.com/openfate-ai/astrology-engine) · [MCP](https://github.com/openfate-ai/openfate-mcp)
+
+**聯絡**　問題與建議請開 [GitHub Issue](https://github.com/openfate-ai/ziwei-engine/issues)。想排自己的盤，到 [OpenFate 線上排盤](https://openfate.ai/zh-hant/ziwei-chart?utm_source=github&utm_medium=readme&utm_campaign=ziwei_engine)。
