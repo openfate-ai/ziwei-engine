@@ -2,7 +2,7 @@
 
 用 Node.js 在本機排紫微斗數本命盤。**十二宮、十四主星、生年四化、三方四正**都能查到星曜所在的宮位。開放資料收錄 **8,784 筆**固定時刻樣本，每筆都能重排。
 
-[English](README.en.md) · [兩張完整命盤](examples/) · [下載年度索引](data/2024.jsonl.gz) · [OpenFate MCP](https://github.com/openfate-ai/openfate-mcp#tools)
+[English](README.en.md) · [十二宮讀盤課](docs/palaces.md) · [兩張完整命盤](examples/) · [下載年度索引](data/2024.jsonl.gz) · [OpenFate MCP](https://github.com/openfate-ai/openfate-mcp#tools)
 
 <picture>
   <source media="(max-width: 670px)" srcset="docs/chart-small.webp">

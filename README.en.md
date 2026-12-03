@@ -1,6 +1,6 @@
 # OpenFate Zi Wei Dou Shu
 
-A local Node.js SDK for the twelve natal palaces, fourteen principal stars, four birth-year transformations and palace relationships. The public archive includes **8,784 reproducible synthetic records**. [繁體中文](README.md) · [Annual index](data/README.md) · [MCP setup](https://github.com/openfate-ai/openfate-mcp#install)
+A local Node.js SDK for the twelve natal palaces, fourteen principal stars, four birth-year transformations and palace relationships. The public archive includes **8,784 reproducible synthetic records**. [繁體中文](README.md) · [Read all twelve palaces](docs/palaces.md) · [Annual index](data/README.md) · [MCP setup](https://github.com/openfate-ai/openfate-mcp#install)
 
 <picture><source media="(max-width: 670px)" srcset="docs/chart-small.webp"><img width="100%" src="docs/chart.webp" alt="Two hours on August 16, 2000. At 04:00 the Life Palace is 午 with Zi Wei, at 06:00 it is 巳 with Tian Xiang."></picture>
 
