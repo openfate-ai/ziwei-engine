@@ -7,6 +7,15 @@ const { resolve } = require('../corpus/verify.cjs');
 const { lookup } = require('../web/chart.cjs');
 const fixture = require('../examples/reading.json');
 
+test('adjacent chart crosses midnight, preserves the sampling convention and stays inside the edition', () => {
+  const { adjacent } = require('../web/chart.cjs');
+  const after = adjacent(sample('2024-02-29', 23).id);
+  assert.equal(after.id, sample('2024-03-01', 1).id);
+  const end = adjacent(sample('2026-12-03', 23).id);
+  assert.equal(end.id, sample('2026-12-03', 21).id);
+  assert.deepEqual(after.chapters, lookup('2024-03-01', 1).chapters);
+});
+
 test('the first and last year clip exactly and leap dates have 24 ordered samples', () => {
   assert.equal([...grid(1900)].length, 335 * 24);
   assert.equal([...grid(2026)].length, 337 * 24);

@@ -1,5 +1,5 @@
 'use strict';
-const { lookup, profile } = require('./chart.cjs');
+const { lookup, profile, adjacent } = require('./chart.cjs');
 const ziwei = profile.slug === 'ziwei';
 const el = (id) => document.getElementById(id);
 const date = el('date'),
@@ -23,6 +23,27 @@ const signNames = {
   Pisces: '雙魚',
 };
 let current;
+let comparison;
+function displayComparison() {
+  if (!el('compare').open || !current) return;
+  comparison ??= adjacent(current.id);
+  const selected = current.chapters.find((c) => c.id === topic.value);
+  const neighbor = comparison.chapters.find((c) => c.id === topic.value);
+  const changed = current.chapters.filter((c, i) => c.text !== comparison.chapters[i].text);
+  const date = comparison.id.slice(0, 10),
+    time = comparison.id.slice(11, 16);
+  el('comparison-label').textContent =
+    date + '　' + time + ' · 13 章中有 ' + changed.length + ' 章文字不同';
+  el('comparison-text').textContent =
+    selected.text === neighbor.text ? '這兩個時刻的本章文字相同。' : neighbor.text;
+  const q = new URLSearchParams({
+    date,
+    hour: String(Number(time.slice(0, 2))),
+    chapter: topic.value,
+  });
+  if (ziwei) q.set('gender', comparison.id.split('/')[1]);
+  el('comparison-link').href = '#' + q.toString();
+}
 function option(value, label) {
   return new Option(label, String(value));
 }
@@ -47,6 +68,7 @@ function displayChapter() {
     rows.append(dt, dd);
   }
   el('evidence').replaceChildren(rows);
+  displayComparison();
 }
 function display(state) {
   const d = state.get('date') || initialDate;
@@ -65,6 +87,7 @@ function display(state) {
   hour.value = String(h);
   if (ziwei) gender.value = g;
   current = next;
+  comparison = undefined;
   el('when').textContent =
     d +
     '　' +
@@ -145,6 +168,7 @@ topic.addEventListener('change', () => {
   history.pushState(null, '', '#' + state);
 });
 window.addEventListener('popstate', load);
+el('compare').addEventListener('toggle', displayComparison);
 window.addEventListener('hashchange', load);
 date.min = profile.start;
 date.max = profile.end;

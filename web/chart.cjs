@@ -15,4 +15,12 @@ function lookup(date, slot) {
   const chart = facts(input);
   return { id, chart, chapters: renderChapters(chart) };
 }
-module.exports = { lookup, profile };
+function adjacent(id) {
+  const step = profile.slug === 'ziwei' ? 2 : 1;
+  const start = Date.parse(id.slice(0, 13) + ':30:00Z');
+  const last = Date.parse(profile.end + 'T' + (24 - step) + ':30:00Z');
+  const next = new Date(start + (start === last ? -step : step) * 3600000);
+  const slot = next.getUTCHours() + (id.endsWith('/male') ? 1 : 0);
+  return lookup(next.toISOString().slice(0, 10), slot);
+}
+module.exports = { lookup, profile, adjacent };
