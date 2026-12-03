@@ -1,0 +1,23 @@
+name: Chart contracts
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run build
+      - name: Reproduce the public index
+        if: matrix.node == 22
+        run: |
+          node scripts/generate-data.cjs "$RUNNER_TEMP/openfate-index"
+          node -e 'const a=require("./data/manifest.json"), b=require(process.env.RUNNER_TEMP+"/openfate-index/manifest.json"); require("node:assert/strict").equal(b.uncompressedSha256,a.uncompressedSha256)'

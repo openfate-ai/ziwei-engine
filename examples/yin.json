@@ -1,0 +1,669 @@
+{
+  "profile": "openfate-ziwei-natal/1",
+  "input": {
+    "datetime": "2000-08-16T04:00:00+08:00",
+    "gender": "female"
+  },
+  "timing": {
+    "instant": "2000-08-15T20:00:00.000Z",
+    "offsetMinutes": 480,
+    "clock": "civil",
+    "clockDateTime": "2000-08-16T04:00:00",
+    "longitude": null,
+    "equationOfTimeMinutes": null,
+    "correctionSeconds": 0,
+    "dayBoundary": "zi-23",
+    "rolledDate": false,
+    "placementDate": "2000-08-16",
+    "hourIndex": 2,
+    "leapMonth": "split-halves"
+  },
+  "lunar": {
+    "year": 2000,
+    "month": 7,
+    "day": 17,
+    "isLeap": false
+  },
+  "lifePalaceIndex": 4,
+  "bodyPalaceIndex": 8,
+  "fiveElementsClass": "木三局",
+  "transformations": [
+    {
+      "type": "祿",
+      "star": "太陽",
+      "palaceIndex": 1,
+      "ref": "/palaces/1/majorStars/0/transformation"
+    },
+    {
+      "type": "權",
+      "star": "武曲",
+      "palaceIndex": 0,
+      "ref": "/palaces/0/majorStars/0/transformation"
+    },
+    {
+      "type": "科",
+      "star": "太陰",
+      "palaceIndex": 9,
+      "ref": "/palaces/9/majorStars/0/transformation"
+    },
+    {
+      "type": "忌",
+      "star": "天同",
+      "palaceIndex": 11,
+      "ref": "/palaces/11/majorStars/0/transformation"
+    }
+  ],
+  "palaces": [
+    {
+      "index": 0,
+      "name": "財帛",
+      "stem": "戊",
+      "branch": "寅",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "武曲",
+          "brightness": "得",
+          "transformation": "權"
+        },
+        {
+          "name": "天相",
+          "brightness": "廟",
+          "transformation": null
+        }
+      ],
+      "minorStars": [
+        {
+          "name": "天馬",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "解神",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "三台",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天壽",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天巫",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天廚",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "陰煞",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天哭",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        43,
+        52
+      ],
+      "trines": [
+        4,
+        8
+      ],
+      "opposite": 6
+    },
+    {
+      "index": 1,
+      "name": "子女",
+      "stem": "己",
+      "branch": "卯",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "太陽",
+          "brightness": "廟",
+          "transformation": "祿"
+        },
+        {
+          "name": "天梁",
+          "brightness": "廟",
+          "transformation": null
+        }
+      ],
+      "minorStars": [],
+      "auxiliaryStars": [
+        {
+          "name": "天刑",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        33,
+        42
+      ],
+      "trines": [
+        5,
+        9
+      ],
+      "opposite": 7
+    },
+    {
+      "index": 2,
+      "name": "夫妻",
+      "stem": "庚",
+      "branch": "辰",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "七殺",
+          "brightness": "廟",
+          "transformation": null
+        }
+      ],
+      "minorStars": [
+        {
+          "name": "右弼",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "火星",
+          "brightness": "陷",
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "封誥",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "華蓋",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        23,
+        32
+      ],
+      "trines": [
+        6,
+        10
+      ],
+      "opposite": 8
+    },
+    {
+      "index": 3,
+      "name": "兄弟",
+      "stem": "辛",
+      "branch": "巳",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "天機",
+          "brightness": "平",
+          "transformation": null
+        }
+      ],
+      "minorStars": [],
+      "auxiliaryStars": [
+        {
+          "name": "天喜",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天空",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "劫殺",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "孤辰",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        13,
+        22
+      ],
+      "trines": [
+        7,
+        11
+      ],
+      "opposite": 9
+    },
+    {
+      "index": 4,
+      "name": "命宮",
+      "stem": "壬",
+      "branch": "午",
+      "isLife": true,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "紫微",
+          "brightness": "廟",
+          "transformation": null
+        }
+      ],
+      "minorStars": [
+        {
+          "name": "文曲",
+          "brightness": "陷",
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "鳳閣",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天福",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "截空",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "蜚廉",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "年解",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        3,
+        12
+      ],
+      "trines": [
+        8,
+        0
+      ],
+      "opposite": 10
+    },
+    {
+      "index": 5,
+      "name": "父母",
+      "stem": "癸",
+      "branch": "未",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [],
+      "minorStars": [
+        {
+          "name": "天鉞",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "陀羅",
+          "brightness": "廟",
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "天姚",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        113,
+        122
+      ],
+      "trines": [
+        9,
+        1
+      ],
+      "opposite": 11
+    },
+    {
+      "index": 6,
+      "name": "福德",
+      "stem": "甲",
+      "branch": "申",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "破軍",
+          "brightness": "得",
+          "transformation": null
+        }
+      ],
+      "minorStars": [
+        {
+          "name": "文昌",
+          "brightness": "得",
+          "transformation": null
+        },
+        {
+          "name": "祿存",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "龍池",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "台輔",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "旬空",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        103,
+        112
+      ],
+      "trines": [
+        10,
+        2
+      ],
+      "opposite": 0
+    },
+    {
+      "index": 7,
+      "name": "田宅",
+      "stem": "乙",
+      "branch": "酉",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [],
+      "minorStars": [
+        {
+          "name": "地空",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "擎羊",
+          "brightness": "陷",
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "咸池",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天貴",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "月德",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        93,
+        102
+      ],
+      "trines": [
+        11,
+        3
+      ],
+      "opposite": 1
+    },
+    {
+      "index": 8,
+      "name": "官祿",
+      "stem": "丙",
+      "branch": "戌",
+      "isLife": false,
+      "isBody": true,
+      "majorStars": [
+        {
+          "name": "廉貞",
+          "brightness": "利",
+          "transformation": null
+        },
+        {
+          "name": "天府",
+          "brightness": "廟",
+          "transformation": null
+        }
+      ],
+      "minorStars": [
+        {
+          "name": "左輔",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "天才",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天虛",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        83,
+        92
+      ],
+      "trines": [
+        0,
+        4
+      ],
+      "opposite": 2
+    },
+    {
+      "index": 9,
+      "name": "僕役",
+      "stem": "丁",
+      "branch": "亥",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "太陰",
+          "brightness": "廟",
+          "transformation": "科"
+        }
+      ],
+      "minorStars": [],
+      "auxiliaryStars": [
+        {
+          "name": "紅鸞",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "恩光",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天官",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天月",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "龍德",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "大耗",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天使",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        73,
+        82
+      ],
+      "trines": [
+        1,
+        5
+      ],
+      "opposite": 3
+    },
+    {
+      "index": 10,
+      "name": "遷移",
+      "stem": "戊",
+      "branch": "子",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "貪狼",
+          "brightness": "旺",
+          "transformation": null
+        }
+      ],
+      "minorStars": [
+        {
+          "name": "鈴星",
+          "brightness": "陷",
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "八座",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        63,
+        72
+      ],
+      "trines": [
+        2,
+        6
+      ],
+      "opposite": 4
+    },
+    {
+      "index": 11,
+      "name": "疾厄",
+      "stem": "己",
+      "branch": "丑",
+      "isLife": false,
+      "isBody": false,
+      "majorStars": [
+        {
+          "name": "天同",
+          "brightness": "不",
+          "transformation": "忌"
+        },
+        {
+          "name": "巨門",
+          "brightness": "不",
+          "transformation": null
+        }
+      ],
+      "minorStars": [
+        {
+          "name": "天魁",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "地劫",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "auxiliaryStars": [
+        {
+          "name": "天德",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "寡宿",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "破碎",
+          "brightness": null,
+          "transformation": null
+        },
+        {
+          "name": "天傷",
+          "brightness": null,
+          "transformation": null
+        }
+      ],
+      "decadeAges": [
+        53,
+        62
+      ],
+      "trines": [
+        3,
+        7
+      ],
+      "opposite": 5
+    }
+  ]
+}

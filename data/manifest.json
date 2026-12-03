@@ -1,0 +1,32 @@
+{
+  "edition": "2024.1",
+  "profile": "openfate-ziwei-natal/1",
+  "dates": 366,
+  "firstDate": "2024-01-01",
+  "lastDate": "2024-12-31",
+  "hoursPerDay": 12,
+  "rows": 8784,
+  "settings": {
+    "clock": "civil",
+    "offset": "+08:00",
+    "dayBoundary": "zi-23",
+    "leapMonth": "split-halves",
+    "genderInputs": [
+      "female",
+      "male"
+    ]
+  },
+  "columns": [
+    "id",
+    "life",
+    "body",
+    "bureau",
+    "lifeStars",
+    "transformations",
+    "lifeDecade"
+  ],
+  "uncompressedSha256": "0fc1ed62276fe82582bb9a5c7745a10aef7c06a2df8797e1bb6d09ae4056a5fb",
+  "gzipSha256": "27e7bde0bcf338bff503f0520286ecc58ea2d7da6db040a3f84e97719b3783ff",
+  "gzipBytes": 52325,
+  "license": "CC BY 4.0"
+}
