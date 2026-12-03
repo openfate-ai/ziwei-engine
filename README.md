@@ -2,7 +2,7 @@
 
 在 **1,111,872 筆紫微命盤樣本**裡，找一張盤，看它的命宮坐哪顆星。每張盤有 **13 章繁體中文解讀**，從十二宮讀到命身合參，全庫共 **14,454,336 章**。讀到空宮可以翻對宮，讀到生年四化可以查是哪顆星。
 
-[線上讀一張盤](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life) · [下載 127 個年度成稿](https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0) · [十二宮讀盤課](docs/palaces.md) · [判讀原始碼](src/readings.cjs) · [English](README.en.md)
+[線上讀一張盤](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life) · [下載 127 個年度成稿](https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0) · [十二宮讀盤課](docs/palaces.md) · [逐步對讀兩張盤](corpus/READ_A_CHART.md) · [判讀原始碼](src/readings.cjs) · [English](README.en.md)
 
 <picture>
   <source media="(max-width: 670px)" srcset="docs/chart-small.webp">
@@ -25,6 +25,8 @@
 2000 年 8 月 16 日女盤，04:30 的命宮在午、坐紫微，06:30 移到巳、坐天相。打開兩張盤的命宮章，看看前者談誰能作決定，後者怎麼讀雙方的條件。展開「盤面依據」便能查到主星、地支與規則。[讀 04:30](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life) · [讀 06:30](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=6&gender=female&chapter=life)
 
 資料涵蓋 **1900-01-31 至 2026-12-03**。每天取十二個時辰，各排女、男兩種傳統行運方向。每行 JSON 都存有 13 章全文、規則和盤面引用。你可以取用一章，也可以改寫公開規則後重製自己的版本。[下載與重製方法](corpus/) · [完整單盤範例](examples/reading.json)
+
+逐章讀回年度壓縮檔，正文合計 **1,467,692,070 個字元**，含標點與空格。相同盤象可以用到同一段文字。每個年度的實際筆數、壓縮檔大小和 SHA-256 都能下載核對。[逐年清單](corpus/manifest.json) · [13 個主題的字數統計](corpus/reading-statistics.json)
 
 ## 在本機排一張盤
 

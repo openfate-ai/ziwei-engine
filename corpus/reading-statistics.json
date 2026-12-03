@@ -1,0 +1,113 @@
+{
+  "edition": "ziwei-readings/1",
+  "unit": "Unicode code points of chapter.text including punctuation and spaces",
+  "records": 1111872,
+  "chapterCount": 14454336,
+  "textCharacters": 1467692070,
+  "topics": [
+    {
+      "id": "life",
+      "chapters": 1111872,
+      "characters": 106616972,
+      "shortest": 76,
+      "longest": 127,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "siblings",
+      "chapters": 1111872,
+      "characters": 114809124,
+      "shortest": 82,
+      "longest": 134,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "partnership",
+      "chapters": 1111872,
+      "characters": 118642292,
+      "shortest": 86,
+      "longest": 137,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "mentoring",
+      "chapters": 1111872,
+      "characters": 111805326,
+      "shortest": 81,
+      "longest": 132,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "resources",
+      "chapters": 1111872,
+      "characters": 109773472,
+      "shortest": 79,
+      "longest": 130,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "rhythm",
+      "chapters": 1111872,
+      "characters": 115170188,
+      "shortest": 82,
+      "longest": 134,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "away",
+      "chapters": 1111872,
+      "characters": 110113058,
+      "shortest": 80,
+      "longest": 131,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "allies",
+      "chapters": 1111872,
+      "characters": 112963082,
+      "shortest": 80,
+      "longest": 134,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "work",
+      "chapters": 1111872,
+      "characters": 112705486,
+      "shortest": 81,
+      "longest": 132,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "home",
+      "chapters": 1111872,
+      "characters": 111039790,
+      "shortest": 79,
+      "longest": 132,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "rest",
+      "chapters": 1111872,
+      "characters": 111449752,
+      "shortest": 81,
+      "longest": 132,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "elders",
+      "chapters": 1111872,
+      "characters": 111594792,
+      "shortest": 80,
+      "longest": 131,
+      "distinctRuleIds": 100
+    },
+    {
+      "id": "life-body",
+      "chapters": 1111872,
+      "characters": 121008736,
+      "shortest": 101,
+      "longest": 112,
+      "distinctRuleIds": 6
+    }
+  ]
+}

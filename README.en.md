@@ -2,7 +2,7 @@
 
 Read 1,111,872 synthetic Zi Wei chart samples, each with thirteen Traditional Chinese chapters on the twelve palaces and the Life and Body Palaces together. The 127 annual downloads contain **14,454,336 full chapters** from January 31, 1900 through December 3, 2026. Each chapter includes its rule and pointers to its chart evidence.
 
-[Read a worked chart](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life) · [Download the annual files](https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0) · [Reproduce the edition](corpus/) · [繁體中文](README.md)
+[Read a worked chart](https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life) · [Download the annual files](https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0) · [Worked comparison in Chinese](corpus/READ_A_CHART.md) · [Reproduce the edition](corpus/) · [繁體中文](README.md)
 
 <picture><source media="(max-width: 670px)" srcset="docs/chart-small.webp"><img width="100%" src="docs/chart.webp" alt="Two hours on August 16, 2000. At 04:00 the Life Palace is 午 with Zi Wei, at 06:00 it is 巳 with Tian Xiang."></picture>
 
@@ -11,6 +11,8 @@ Read 1,111,872 synthetic Zi Wei chart samples, each with thirteen Traditional Ch
 At 04:00 on August 16, 2000 (female direction input, UTC+8 civil clock), the Life Palace is 午 and contains 紫微 (Zi Wei). At 06:00 it moves to 巳 and contains 天相 (Tian Xiang). In the first chart, palace 4 points across to 遷移 at 子. The second chart points across to 亥. Open either JSON file to follow the palace indices and star references. Star and palace names use Traditional Chinese. [04:00 chart](examples/yin.json) · [06:00 chart](examples/mao.json) · [Worked method](docs/method.md)
 
 Call `readZiweiChart(chart)` on a public natal chart to reproduce its thirteen chapters. Each sampled hour has two traditional cycle-direction inputs, for 555,936 distinct instants. [Full example](examples/reading.json)
+
+The published chapter bodies contain **1,467,692,070 Unicode code points**, including punctuation and whitespace. Similar placements can share text. [SHA-256 and counts by year](corpus/manifest.json) · [Text lengths by topic](corpus/reading-statistics.json)
 
 ## Run locally
 
