@@ -176,6 +176,46 @@
       .receipt > div { grid-template-columns: 4.6em 1fr; }
       .receipt dd { font-size: 13.5px; }
     }
+
+    .trace-body { display: grid; grid-template-columns: 30% 1fr; align-items: center; padding-top: 22px; }
+    .relation-type { font: 600 64px/1 var(--serif); letter-spacing: .06em; }
+    .relation-type .en { margin-top: 12px; font-size: 13px; letter-spacing: .08em; }
+    .receipt { border-left: 1px solid var(--rule); padding-left: 28px; }
+    .receipt > div { display: grid; grid-template-columns: 6em 1fr; align-items: baseline; gap: 8px; padding: 8px 0; }
+    .receipt > div + div { border-top: 1px solid var(--rule); }
+    .receipt dt { font: 400 12px/1.3 var(--mono); color: var(--muted); }
+    .receipt dd { font: 400 16px/1.35 var(--mono); overflow-wrap: anywhere; }
+    .receipt dd b { font-weight: 400; background: var(--inv-bg); color: var(--inv-ink); padding: 0 .15em; }
+
+    .zwpair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; padding-top: 22px; }
+    .zw { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(4, 74px); border-top: 1px solid var(--ink); border-left: 1px solid var(--rule); }
+    .zw > div { border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 6px 7px; position: relative; }
+    .zw b { font: 600 17px/1 var(--serif); }
+    .zw small { position: absolute; right: 7px; top: 8px; font: 400 10.5px/1 var(--sans); color: var(--muted); letter-spacing: .04em; }
+    .zw p { margin-top: 9px; display: flex; flex-wrap: wrap; gap: 0 5px; }
+    .zw em { font: 600 15px/1.3 var(--serif); font-style: normal; }
+    .zw i { font: 400 11px/1.3 var(--sans); font-style: normal; color: var(--muted); }
+    .zw .hit { background: var(--inv-bg); color: var(--inv-ink); }
+    .zw .hit small, .zw .hit i { color: var(--inv-ink); opacity: .75; }
+    .zw .core { grid-column: 2 / 4; grid-row: 2 / 4; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; }
+    .zw .core time { font: 400 13px/1 var(--mono); color: var(--muted); letter-spacing: .06em; }
+    .zw .core strong { font: 600 28px/1.15 var(--serif); letter-spacing: .1em; }
+    .zw .core span { font: 400 13px/1.3 var(--serif); color: var(--muted); }
+    @media (max-width: 590px) {
+      .zwpair { grid-template-columns: 1fr; gap: 18px; padding-top: 14px; }
+      .zw { grid-template-rows: repeat(4, 64px); }
+      .zw em { font-size: 13.5px; }
+      .zw b { font-size: 15px; }
+      .zw small { font-size: 9.5px; }
+      .zw .core strong { font-size: 22px; }
+      .trace-body { display: block; padding-top: 14px; }
+      .relation-type { font-size: 44px; }
+      .relation-type .en { display: inline; margin-left: 10px; }
+      .receipt { border-left: 0; border-top: 1px solid var(--rule); padding: 6px 0 0; margin-top: 14px; }
+      .receipt > div { grid-template-columns: 4.6em 1fr; }
+      .receipt dd { font-size: 13.5px; }
+    }
+
   </style>
 </head>
 <body>
@@ -200,6 +240,26 @@
 
     <figure id="stats-en" style="padding:0 0 6px;border:0">
       <dl class="stats"><div><dd>1,111,872</dd><dt>chart samples</dt></div><div><dd>14,454,336</dd><dt>reading chapters</dt></div><div><dd>14</dd><dt>principal stars</dt></div><div><dd>1900–2026</dd><dt>24 charts a day</dt></div></dl>
+    </figure>
+
+    <figure id="two-hours">
+      <figcaption><div><div class="kicker"><b>Fig. 01</b> · One hour apart</div><h2>一個時辰之差</h2></div><span class="meta">2000.08.16 · 女 · UTC+8</span></figcaption>
+      <div class="zwpair"><div class="zw"><div><b>巳</b><small>兄弟</small><p><em>天機</em></p></div><div class="hit"><b>午</b><small>命宮</small><p><em>紫微</em></p></div><div><b>未</b><small>父母</small><p><i>空宮</i></p></div><div><b>申</b><small>福德</small><p><em>破軍</em></p></div><div><b>辰</b><small>夫妻</small><p><em>七殺</em></p></div><div class="core"><time>04:00 寅時</time><strong>紫微坐命</strong><span>命宮在午 · 對宮遷移在子</span></div><div><b>酉</b><small>田宅</small><p><i>空宮</i></p></div><div><b>卯</b><small>子女</small><p><em>太陽</em><em>天梁</em></p></div><div><b>戌</b><small>官祿</small><p><em>廉貞</em><em>天府</em></p></div><div><b>寅</b><small>財帛</small><p><em>武曲</em><em>天相</em></p></div><div><b>丑</b><small>疾厄</small><p><em>天同</em><em>巨門</em></p></div><div><b>子</b><small>遷移</small><p><em>貪狼</em></p></div><div><b>亥</b><small>僕役</small><p><em>太陰</em></p></div></div><div class="zw"><div class="hit"><b>巳</b><small>命宮</small><p><em>天相</em></p></div><div><b>午</b><small>父母</small><p><em>天梁</em></p></div><div><b>未</b><small>福德</small><p><em>廉貞</em><em>七殺</em></p></div><div><b>申</b><small>田宅</small><p><i>空宮</i></p></div><div><b>辰</b><small>兄弟</small><p><em>巨門</em></p></div><div class="core"><time>06:00 卯時</time><strong>天相坐命</strong><span>命宮在巳 · 對宮遷移在亥</span></div><div><b>酉</b><small>官祿</small><p><i>空宮</i></p></div><div><b>卯</b><small>夫妻</small><p><em>紫微</em><em>貪狼</em></p></div><div><b>戌</b><small>僕役</small><p><em>天同</em></p></div><div><b>寅</b><small>子女</small><p><em>天機</em><em>太陰</em></p></div><div><b>丑</b><small>財帛</small><p><em>天府</em></p></div><div><b>子</b><small>疾厄</small><p><em>太陽</em></p></div><div><b>亥</b><small>遷移</small><p><em>武曲</em><em>破軍</em></p></div></div></div>
+      <p class="foot"><span>同一天，晚兩小時出生，命宮從午移到巳，主星從紫微換成天相。</span><span class="en">Same day, two hours later: the Life Palace moves from 午 to 巳.</span></p>
+    </figure>
+
+    <figure id="rule-trace">
+      <figcaption><div><div class="kicker"><b>Fig. 02</b> · Rule trace</div><h2>從一章查回命盤</h2></div><span class="meta">examples/reading.json</span></figcaption>
+      <div class="trace-body">
+        <p class="relation-type">命宮<span class="en">LIFE PALACE</span></p>
+        <dl class="receipt">
+          <div><dt>樣本</dt><dd>2000-08-16T04:30+08:00/female</dd></div>
+          <div><dt>規則</dt><dd>zw.life.seat.<b>紫微</b></dd></div>
+          <div><dt>本宮</dt><dd>/palaces/4 → <b>午</b> · 紫微</dd></div>
+          <div><dt>對宮</dt><dd>/palaces/10 → 子 · 貪狼</dd></div>
+        </dl>
+      </div>
+      <p class="foot"><span>每一章都寫明用了哪條規則、看了盤上哪幾個欄位。</span><span class="en">Every chapter names its rule and the chart fields it read.</span></p>
     </figure>
   </main>
 </body>
