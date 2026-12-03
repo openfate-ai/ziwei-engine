@@ -1,6 +1,6 @@
 {
   "name": "@openfate/ziwei-engine",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Local Zi Wei Dou Shu charts with twelve palaces, natal transformations, opposite palaces and explicit clock conventions.",
   "main": "./src/index.cjs",
   "types": "./src/index.d.ts",
@@ -16,7 +16,8 @@
     "README.md",
     "README.en.md",
     "NOTICE.md",
-    "npm-shrinkwrap.json"
+    "npm-shrinkwrap.json",
+    "vendor/iztro"
   ],
   "license": "MIT",
   "author": "OpenFate",
@@ -36,12 +37,16 @@
   },
   "dependencies": {
     "@openfate/true-solar-time": "4.0.2",
-    "iztro": "https://raw.githubusercontent.com/openfate-ai/ziwei-engine/10999ad4338b758b38475f156de27fac35fd6538/vendor/iztro-2.5.8-openfate.1.tgz"
+    "dayjs": "1.11.23",
+    "i18next": "26.7.2",
+    "lunar-lite": "0.2.9",
+    "lunar-typescript": "1.8.7"
   },
   "publishConfig": {
     "access": "public"
   },
   "devDependencies": {
     "typescript": "5.9.3"
-  }
+  },
+  "type": "commonjs"
 }

@@ -16,7 +16,7 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm test
       - run: npm run build
-      - name: Verify the upstream palace package and its manifest patch
+      - name: Verify the upstream placement runtime and license
         if: matrix.node == 22
         run: python3 scripts/prepare-iztro.py --verify
       - name: Reproduce the public index

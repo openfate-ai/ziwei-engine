@@ -13,7 +13,8 @@ At 04:00 on August 16, 2000 (female direction input, UTC+8 civil clock), the Lif
 Install the SDK into a Node.js 20 or newer project.
 
 ```sh
-npm install https://github.com/openfate-ai/ziwei-engine/releases/download/v0.1.1/openfate-ziwei-engine-0.1.1.tgz
+curl -fLO https://github.com/openfate-ai/ziwei-engine/releases/download/v0.1.2/openfate-ziwei-engine-0.1.2.tgz
+npm install ./openfate-ziwei-engine-0.1.2.tgz
 ```
 
 To run the examples with their original fixtures, clone the repository.

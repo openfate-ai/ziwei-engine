@@ -81,7 +81,7 @@ test('leap-month choice changes the placement month after day fifteen', async ()
   assert.notEqual(split.lifePalaceIndex, same.lifePalaceIndex);
 });
 test('a caller configuring its own iztro instance cannot change this public profile', async () => {
-  const { astro } = require('iztro');
+  const { astro } = require('../vendor/iztro/lib/index.js');
   astro.config({ yearDivide: 'exact', algorithm: 'default', dayDivide: 'current' });
   const outcomes = await Promise.all([calculateZiweiChart(input), calculateZiweiChart(input)]);
   assert.deepEqual(outcomes[0], outcomes[1]);

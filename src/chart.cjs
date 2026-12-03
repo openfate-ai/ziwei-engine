@@ -1,6 +1,6 @@
 'use strict';
 
-const { astro } = require('iztro');
+const { astro } = require('../vendor/iztro/lib/index.js');
 const { calculateMeeusEquationOfTime } = require('@openfate/true-solar-time');
 const { readClock, coordinate } = require('./clock.cjs');
 

@@ -1,16 +1,19 @@
 {
   "name": "@openfate/ziwei-engine",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "lockfileVersion": 3,
   "requires": true,
   "packages": {
     "": {
       "name": "@openfate/ziwei-engine",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "license": "MIT",
       "dependencies": {
         "@openfate/true-solar-time": "4.0.2",
-        "iztro": "https://raw.githubusercontent.com/openfate-ai/ziwei-engine/10999ad4338b758b38475f156de27fac35fd6538/vendor/iztro-2.5.8-openfate.1.tgz"
+        "dayjs": "1.11.23",
+        "i18next": "26.7.2",
+        "lunar-lite": "0.2.9",
+        "lunar-typescript": "1.8.7"
       },
       "devDependencies": {
         "typescript": "5.9.3"
@@ -57,18 +60,6 @@
         "typescript": {
           "optional": true
         }
-      }
-    },
-    "node_modules/iztro": {
-      "version": "2.5.8-openfate.1",
-      "resolved": "https://raw.githubusercontent.com/openfate-ai/ziwei-engine/10999ad4338b758b38475f156de27fac35fd6538/vendor/iztro-2.5.8-openfate.1.tgz",
-      "integrity": "sha512-trbzF6VJhiyf48wmGd0pFk9yUadMAmh3OUIaR4oGbmHBbAT1tIlMnjsity8mW3/BneRKqeyNkrpXBCxqF8rkrw==",
-      "license": "MIT",
-      "dependencies": {
-        "dayjs": "^1.11.10",
-        "i18next": "26.7.2",
-        "lunar-lite": "^0.2.8",
-        "lunar-typescript": "^1.7.8"
       }
     },
     "node_modules/lunar-lite": {
