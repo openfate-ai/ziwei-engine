@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="docs/figures/hero-en-small-dark.webp">
   <source media="(max-width: 700px)" srcset="docs/figures/hero-en-small.webp">
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/hero-en-dark.webp">
-  <img src="docs/figures/hero-en.webp" width="100%" alt="OpenFate Zi Wei Dou Shu Engine v0.2.0. Twelve palaces, 14 principal stars, 1.11 million charts.">
+  <img src="docs/figures/hero-en.webp" width="100%" alt="OpenFate Zi Wei Dou Shu Engine v0.3.0. Twelve palaces, 14 principal stars, 1.11 million charts.">
 </picture>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://openfate-ai.github.io/ziwei-engine/"><img alt="Online reader" src="https://img.shields.io/badge/reader-online-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
 </p>
 
-<p align="center"><a href="https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life"><strong>Read a chart</strong></a>　·　<a href="docs/palaces.md">Twelve-palace lesson</a>　·　<a href="https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0">Download the corpus</a>　·　<a href="#developer">Developer guide</a>　·　<a href="README.md">繁體中文</a>　·　<a href="README.zh-Hans.md">简体中文</a></p>
+<p align="center"><a href="https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life"><strong>Read a chart</strong></a>　·　<a href="docs/palaces.md">Twelve-palace lesson</a>　·　<a href="https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0">Download the corpus</a>　·　<a href="#pattern-atlas">83 Zi Wei rules</a>　·　<a href="#developer">Developer guide</a>　·　<a href="README.md">繁體中文</a>　·　<a href="README.zh-Hans.md">简体中文</a></p>
 
 <p align="center"><em>Every placement rule, clock convention and reading rule is public: check it, change it, and rebuild the whole corpus.</em></p>
 
@@ -40,6 +40,16 @@ Read **1,111,872 synthetic Zi Wei charts**, each with **thirteen Traditional Chi
 At 04:00 on August 16, 2000 (female direction input, UTC+8 civil clock), the Life Palace is 午 and contains 紫微 (Zi Wei). At 06:00 it moves to 巳 and contains 天相 (Tian Xiang). In the first chart, palace 4 points across to 遷移 at 子. The second chart points across to 亥. Star and palace names use Traditional Chinese. [04:00 chart](examples/yin.json) · [06:00 chart](examples/mao.json) · [Worked method](docs/method.md) · [Worked comparison in Chinese](corpus/READ_A_CHART.md)
 
 </details>
+
+<a id="pattern-atlas"></a>
+
+## 83 Zi Wei rules
+
+The four pattern lists in volume one of *Zi Wei Dou Shu Quan Shu* contain 49 entries. This atlas evaluates those entries and 34 additional star configurations. Pick a rule to see which palaces must meet, which star must be present and how many sampled charts satisfy the published conditions. Two entries require personal history.
+
+[Explore the atlas](https://openfate-ai.github.io/ziwei-engine/atlas/) · [Download the annual pattern indexes](https://github.com/openfate-ai/ziwei-engine/releases/tag/patterns-v1.0.0) · [Reproduce the counts](atlas/)
+
+**The same three stars stay together. Why does the rule stop matching?** At 20:30 on 8 May 1900, Zi Wei, Zuo Fu and You Bi share the Life Palace in Wei. At 22:30 the trio still occupies Wei, but Wei is now the Parents Palace. The classical Court Assembly entry requires the Life Palace. [20:30 match](https://openfate-ai.github.io/ziwei-engine/atlas/#rule=court-assembly&id=1900-05-08T20%3A30%3A00%2B08%3A00%2Ffemale) · [22:30 comparison](https://openfate-ai.github.io/ziwei-engine/atlas/#rule=court-assembly&id=1900-05-08T22%3A30%3A00%2B08%3A00%2Ffemale)
 
 <a id="contents"></a>
 
@@ -95,8 +105,8 @@ The 2024 index samples twelve hours per day and two sex inputs per slot. Each ro
 Install the SDK into a Node.js 20 or newer project.
 
 ```sh
-curl -fLO https://github.com/openfate-ai/ziwei-engine/releases/download/v0.2.0/openfate-ziwei-engine-0.2.0.tgz
-npm install ./openfate-ziwei-engine-0.2.0.tgz
+curl -fLO https://github.com/openfate-ai/ziwei-engine/releases/download/v0.3.0/openfate-ziwei-engine-0.3.0.tgz
+npm install ./openfate-ziwei-engine-0.3.0.tgz
 ```
 
 Run this from the repository root. After installing the package, replace `require('.')` with `require('@openfate/ziwei-engine')`.
@@ -149,6 +159,7 @@ Use a Gregorian date in 1900-01-31 through 2099-12-31 and an explicit offset at 
 
 | Date | Version | What changed |
 | :-- | :-- | :-- |
+| 2026‑12‑03 | SDK v0.3.0 | 83 Zi Wei rules · [Atlas](https://openfate-ai.github.io/ziwei-engine/atlas/) |
 | 2026‑12‑03 | SDK v0.2.0 | Thirteen Traditional Chinese chapters with rule branch and chart pointers; reproduce published chapters by corpus ID; online reader |
 | 2026‑12‑03 | Corpus v1.0.0 | 1,111,872 charts and 14,454,336 chapters, 1900–2026, in 127 annual files |
 | 2026‑12‑03 | SDK v0.1.2 | Bundles the original iztro 2.5.8 runtime and license; other dependencies from npm |

@@ -1,0 +1,2429 @@
+{
+  "edition": "patterns-v1.0.0",
+  "engine": "ziwei-engine",
+  "from": "1900-01-31",
+  "through": "2026-12-03",
+  "settings": {
+    "offset": "+08:00",
+    "clock": "civil",
+    "dayBoundary": "zi-23",
+    "leapMonth": "split-halves",
+    "placement": "zhongzhou",
+    "hours": 12,
+    "directions": [
+      "female",
+      "male"
+    ]
+  },
+  "charts": 1111872,
+  "license": "CC BY 4.0",
+  "rules": [
+    {
+      "id": "wealth-shade-seal",
+      "name": "財蔭夾印",
+      "group": "定富局",
+      "reading": "先找天相，再看武曲與天梁是否各佔它隔壁一宮。命宮與田宅宮兩種取法都驗算。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定富局",
+      "variant": false,
+      "matched": 0,
+      "miss": 1111872,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "nearMiss": "1900-01-31T00:30:00+08:00/female"
+      },
+      "nearMissUnmet": 1
+    },
+    {
+      "id": "lights-flank-wealth",
+      "name": "日月夾財",
+      "group": "定富局",
+      "reading": "武曲落命或財帛，兩鄰宮分見太陽和太陰。隔一宮以上就不能稱夾。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定富局",
+      "variant": false,
+      "matched": 30180,
+      "miss": 1081692,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-01T06:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-01T08:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "wealth-lu-horse",
+      "name": "財祿夾馬",
+      "group": "定富局",
+      "reading": "天馬在命，武曲與祿存在它的前後鄰宮各守一邊。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定富局",
+      "variant": false,
+      "matched": 1332,
+      "miss": 1110540,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1907-02-26T18:30:00+08:00/female",
+        "pairedContrast": "1907-02-26T20:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "shade-seal-body",
+      "name": "蔭印拱身",
+      "group": "定富局",
+      "reading": "身宮落田宅，天梁與天相從三方或對宮會身，身宮本位也要查空曜。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定富局",
+      "variant": false,
+      "matched": 0,
+      "miss": 1111872,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "nearMiss": "1900-01-31T00:30:00+08:00/female"
+      },
+      "nearMissUnmet": 2
+    },
+    {
+      "id": "lights-at-home",
+      "name": "日月照璧",
+      "group": "定富局",
+      "reading": "在田宅宮直接找太陽、太陰。兩星同度才成立。",
+      "aliases": [
+        "日月照壁"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定富局",
+      "variant": false,
+      "matched": 16022,
+      "miss": 1095850,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-02T08:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-02T10:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "sun-at-noon",
+      "name": "金燦光輝",
+      "group": "定富局",
+      "reading": "命在午，太陽獨坐。獨坐只計十四主星，輔曜仍可同宮。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定富局",
+      "variant": false,
+      "matched": 6280,
+      "miss": 1105592,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-15T16:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-15T18:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lights-flank-life",
+      "name": "日月夾命",
+      "group": "定貴局",
+      "reading": "日月分居命宮兩鄰，命宮本位有吉曜且避空曜。可展開看本版列入哪些星。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 8452,
+      "miss": 1103420,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-15T14:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-15T16:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "sun-at-mao",
+      "name": "日出扶桑",
+      "group": "定貴局",
+      "reading": "太陽在卯，守命宮或官祿宮。兩種宮名都照原條列入。",
+      "aliases": [
+        "日照雷門"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 19536,
+      "miss": 1092336,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T06:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T08:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "moon-at-hai",
+      "name": "月落亥宮",
+      "group": "定貴局",
+      "reading": "命在亥且由太陰坐守。先認地支，再認命宮，可以避開把別宮的亥月也算進來。",
+      "aliases": [
+        "月朗天門"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 9768,
+      "miss": 1102104,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T06:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T08:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "moon-at-zi-property",
+      "name": "月生滄海",
+      "group": "定貴局",
+      "reading": "按〈定貴局〉本條取太陰在子守田宅。天同太陰在子坐命另可查主星組合。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 9392,
+      "miss": 1102480,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-07T10:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-07T12:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "assistants-emperor",
+      "name": "輔弼拱主",
+      "group": "定貴局",
+      "reading": "紫微守命，左輔右弼分夾或由兩個三合宮拱照。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 5138,
+      "miss": 1106734,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-03-05T04:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-03-05T06:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "court-assembly",
+      "name": "君臣慶會",
+      "group": "定貴局",
+      "reading": "採原條的同守讀法。紫微、左輔、右弼要一起落命宮，可逐顆查位置。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 1290,
+      "miss": 1110582,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-05-08T20:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-05-08T22:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "wealth-seal-lu",
+      "name": "財印夾祿",
+      "group": "定貴局",
+      "reading": "本條將祿取祿存，另查注文所列的天梁和天相，看它們能否分夾命或財帛的祿存。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 0,
+      "miss": 1111872,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "nearMiss": "1900-01-31T04:30:00+08:00/female"
+      },
+      "nearMissUnmet": 1
+    },
+    {
+      "id": "lu-horse-seal",
+      "name": "祿馬佩印",
+      "group": "定貴局",
+      "reading": "本版把「馬前」取地支順行下一宮。天馬與天相同宮，祿存須在該宮的下一支。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 14208,
+      "miss": 1097664,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1907-02-16T14:30:00+08:00/female",
+        "pairedContrast": "1907-02-16T12:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "nobles-opposite",
+      "name": "坐貴向貴",
+      "group": "定貴局",
+      "reading": "天魁、天鉞必須一顆坐命，另一顆在對宮。互換兩顆星的位置也成立。",
+      "aliases": [
+        "天乙拱命"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 55652,
+      "miss": 1056220,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "horse-and-blade",
+      "name": "馬頭帶劍",
+      "group": "定貴局",
+      "reading": "採〈定貴局〉「馬有刃」的同宮讀法，命宮同見天馬與擎羊。午宮擎羊獨列另一條。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 0,
+      "miss": 1111872,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "nearMiss": "1900-01-31T00:30:00+08:00/female"
+      },
+      "nearMissUnmet": 1
+    },
+    {
+      "id": "seven-kill-north",
+      "name": "七殺朝斗",
+      "group": "定貴局",
+      "reading": "本版用寅、申、子、午四地的七殺守命取格，並列對宮供對讀。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 32376,
+      "miss": 1079496,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T16:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T18:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lights-both-bright",
+      "name": "日月並明",
+      "group": "定貴局",
+      "reading": "本版取太陽在巳、太陰在酉，命居其一，從另一三合宮照入。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 13790,
+      "miss": 1098082,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-13T10:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-13T12:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "pearl-at-sea",
+      "name": "明珠出海",
+      "group": "定貴局",
+      "reading": "本版取未宮空命，太陽在卯、太陰在亥，由兩個三合宮會命。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 9764,
+      "miss": 1102108,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-06T14:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-06T16:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lights-together",
+      "name": "日月同臨",
+      "group": "定貴局",
+      "reading": "太陽與太陰同坐命宮，兩顆主星都必須出現在命宮清單。",
+      "aliases": [
+        "日月同宮"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 16036,
+      "miss": 1095836,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-03T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-03T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "punishment-prison",
+      "name": "刑囚夾印",
+      "group": "定貴局",
+      "reading": "依本條注文，廉貞和天刑同臨命宮或身宮。格名保留原文，判準列出採用的同臨讀法。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 15346,
+      "miss": 1096526,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-03T14:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-03T16:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "three-transformations",
+      "name": "科權祿拱",
+      "group": "定貴局",
+      "reading": "將生年化科、化權、化祿定位，三者都要進命宮三方四正。",
+      "aliases": [
+        "三奇嘉會",
+        "三奇加會"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 54428,
+      "miss": 1057444,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1901-02-20T04:30:00+08:00/female",
+        "pairedContrast": "1901-02-20T06:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "fire-greedy",
+      "name": "貪火相逢",
+      "group": "定貴局",
+      "reading": "取命宮貪狼與火星同坐，兩星在本版亮度表皆須達廟或旺。另列寬式同宮供對照。",
+      "aliases": [
+        "火貪廟旺"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 940,
+      "miss": 1110932,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-06-07T16:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-06-07T18:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "martial-at-mao",
+      "name": "武曲守垣",
+      "group": "定貴局",
+      "reading": "依本條只取卯宮武曲守命。同是武曲坐命，換到其他地支就歸對照。",
+      "aliases": [
+        "將星得地"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 7866,
+      "miss": 1104006,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-05T22:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-06T00:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "treasury-minister",
+      "name": "府相朝垣",
+      "group": "定貴局",
+      "reading": "採天府、天相分居財帛與官祿，兩宮分別從三合會命的讀法。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 92696,
+      "miss": 1019176,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-02T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-02T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "emperor-treasury-court",
+      "name": "紫府朝垣",
+      "group": "定貴局",
+      "reading": "此版要求紫微天府均在命宮以外會照，與紫府兩星同坐命宮分開。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 141286,
+      "miss": 970586,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00/female",
+        "miss": "1900-01-31T04:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "hidden-literary",
+      "name": "文星暗拱",
+      "group": "定貴局",
+      "reading": "本版把暗拱解為昌曲分夾命宮。文昌在前或文曲在前都可。",
+      "aliases": [
+        "昌曲夾命"
+      ],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 30700,
+      "miss": 1081172,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-08-25T04:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-08-25T06:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "power-lu-in-life",
+      "name": "權祿生逢",
+      "group": "定貴局",
+      "reading": "兩顆帶生年權、祿的星同在命宮，並檢查各自亮度達廟旺。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 3046,
+      "miss": 1108826,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1901-02-22T00:30:00+08:00/female",
+        "pairedContrast": "1901-02-22T02:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "blade-temple",
+      "name": "羊刃入廟",
+      "group": "定貴局",
+      "reading": "命居四墓，擎羊守命，同時檢查命宮四正可會到吉曜。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 42984,
+      "miss": 1068888,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1901-02-19T08:30:00+08:00/female",
+        "pairedContrast": "1901-02-19T10:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "gate-machine-mao",
+      "name": "巨機居卯",
+      "group": "定貴局",
+      "reading": "巨門、天機同守卯宮之命。二星同宮而地支不同，仍可在主星組合查到。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 10384,
+      "miss": 1101488,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-02T22:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-03T00:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "visible-hidden-lu",
+      "name": "明祿暗祿",
+      "group": "定貴局",
+      "reading": "本版以命宮明見祿存或化祿，地支六合的暗合宮見另一祿。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 14788,
+      "miss": 1097084,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-13T12:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-13T14:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "visible-ke-hidden-lu",
+      "name": "科明暗祿",
+      "group": "定貴局",
+      "reading": "本版取化科居命，六合宮見祿存或化祿，列出暗合宮實際地支。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": true,
+      "matched": 14830,
+      "miss": 1097042,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-04T18:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-04T20:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lights-emperor",
+      "name": "金輿扶駕",
+      "group": "定貴局",
+      "reading": "紫微守命，太陽太陰各在一側鄰宮。照同一把尺檢查所有出生樣本。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貴局",
+      "variant": false,
+      "matched": 0,
+      "miss": 1111872,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "nearMiss": "1900-02-01T06:30:00+08:00/female"
+      },
+      "nearMissUnmet": 1
+    },
+    {
+      "id": "lianzhen-void",
+      "name": "生不逢時",
+      "group": "定貧賤局",
+      "reading": "只辨廉貞守命及空曜同宮的組合。古格名保留作檢索，盤面的辨認不涉及個人境遇。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貧賤局",
+      "variant": false,
+      "matched": 32014,
+      "miss": 1079858,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lu-two-malefics",
+      "name": "祿逢兩殺",
+      "group": "定貧賤局",
+      "reading": "祿存守命，空曜同宮，四正再至少見兩顆煞曜。本版逐項列出選用的空、煞名單。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貧賤局",
+      "variant": true,
+      "matched": 15492,
+      "miss": 1096380,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-04-29T18:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-04-29T20:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "horse-void",
+      "name": "馬落空亡",
+      "group": "定貧賤局",
+      "reading": "先定位天馬，再查同一宮的空曜。可由盤面核對哪一顆空曜使條件成立。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貧賤局",
+      "variant": true,
+      "matched": 446870,
+      "miss": 665002,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T06:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T08:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lights-obscured",
+      "name": "日月藏輝",
+      "group": "定貧賤局",
+      "reading": "本版檢查日月都落陷，且巨門進入命宮四正。亮度採本 SDK 的中州派表。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貧賤局",
+      "variant": true,
+      "matched": 55208,
+      "miss": 1056664,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-01T10:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-01T12:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "wealth-prison",
+      "name": "財與囚仇",
+      "group": "定貧賤局",
+      "reading": "逐宮找武曲、廉貞能否同守命或身。符合與否由安星實算。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貧賤局",
+      "variant": false,
+      "matched": 0,
+      "miss": 1111872,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "nearMiss": "1900-01-31T00:30:00+08:00/female"
+      },
+      "nearMissUnmet": 1
+    },
+    {
+      "id": "broken-army-fallen",
+      "name": "一生孤貧",
+      "group": "定貧賤局",
+      "reading": "依古名編目，只計破軍守命且亮度為陷的盤面條件。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貧賤局",
+      "variant": false,
+      "matched": 15078,
+      "miss": 1096794,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-01T22:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-02T00:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "four-malefics",
+      "name": "君子在野",
+      "group": "定貧賤局",
+      "reading": "本版採命或身的四正會齊羊陀火鈴，該本宮另有落陷主星。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貧賤局",
+      "variant": true,
+      "matched": 4546,
+      "miss": 1107326,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-02T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-02T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "two-lu-void",
+      "name": "兩重華蓋",
+      "group": "定貧賤局",
+      "reading": "依本條直接查祿存、化祿同守命，且命宮遇地空或地劫。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定貧賤局",
+      "variant": false,
+      "matched": 964,
+      "miss": 1110908,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-05-18T18:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-05-18T20:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "wind-cloud",
+      "name": "風雲際會",
+      "group": "定雜局",
+      "reading": "命、身底盤偏弱，大限與其中某一流年的命宮四正都能會到本命祿馬。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定雜局",
+      "variant": true,
+      "matched": 107606,
+      "miss": 1004266,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T14:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T16:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "brocade",
+      "name": "錦上添花",
+      "group": "定雜局",
+      "reading": "同一大限見煞星守本位，也有廟旺主星與吉曜照會。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定雜局",
+      "variant": true,
+      "matched": 986780,
+      "miss": 125092,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00/female",
+        "miss": "1900-02-03T16:30:00+08:00/female",
+        "pairedContrast": "1900-02-03T16:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "horse-weary",
+      "name": "祿衰馬困",
+      "group": "定雜局",
+      "reading": "大限四正見七殺，本命祿存、天馬所在的宮位各見空曜。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定雜局",
+      "variant": true,
+      "matched": 125986,
+      "miss": 985886,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T06:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T08:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "return-in-glory",
+      "name": "衣錦還鄉",
+      "group": "定雜局",
+      "reading": "先查四十歲後的大限是否走辰戌丑未。少年的實際經歷另從本人提供的資料判斷。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定雜局",
+      "variant": true,
+      "matched": 0,
+      "miss": 0,
+      "pending": 1111872,
+      "examples": {
+        "pending": "1900-01-31T00:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "successive-limits",
+      "name": "步數無依",
+      "group": "定雜局",
+      "reading": "本版把「接限」讀作連續兩個大限均落弱宮，列出相鄰的兩段虛歲。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定雜局",
+      "variant": true,
+      "matched": 436518,
+      "miss": 675354,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T00:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "water-stars",
+      "name": "水上駕星",
+      "group": "定雜局",
+      "reading": "此條寫相鄰年度生活起落。本版接受本人提供的逐年評記，以至少三個連續年份交替為明確門檻。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定雜局",
+      "variant": true,
+      "matched": 0,
+      "miss": 0,
+      "pending": 1111872,
+      "examples": {
+        "pending": "1900-01-31T00:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "mixed-limits",
+      "name": "吉凶相伴",
+      "group": "定雜局",
+      "reading": "本版檢查命有主星且連續兩個大限由強宮走入弱宮，列出涉及的宮位。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定雜局",
+      "variant": true,
+      "matched": 750394,
+      "miss": 361478,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00/female",
+        "miss": "1900-01-31T02:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T02:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "spring-after-winter",
+      "name": "枯木逢春",
+      "group": "定雜局",
+      "reading": "本命命宮偏弱，後來某步大限行至廟旺主星並會吉的宮位。",
+      "aliases": [],
+      "source": "https://zh.wikisource.org/w/index.php?title=紫微斗數全書/卷一&oldid=13706661#定雜局",
+      "variant": true,
+      "matched": 326788,
+      "miss": 785084,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T14:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T16:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "emperor-treasury",
+      "name": "紫府同宮",
+      "group": "補充星系與結構",
+      "reading": "命宮有紫微與天府同坐。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 16286,
+      "miss": 1095586,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-04T00:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-04T02:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "war-wolf",
+      "name": "殺破狼",
+      "group": "補充星系與結構",
+      "reading": "七殺、破軍、貪狼分布於命、財、官的三合結構。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 277920,
+      "miss": 833952,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "machine-moon",
+      "name": "機月同梁",
+      "group": "補充星系與結構",
+      "reading": "天機、太陰、天同、天梁四星都入命宮三方四正。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 138486,
+      "miss": 973386,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T04:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T06:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "sun-beam-literary-lu",
+      "name": "陽梁昌祿",
+      "group": "補充星系與結構",
+      "reading": "太陽、天梁、文昌、祿存四者都在命宮四正。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 27358,
+      "miss": 1084514,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T04:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T06:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "sun-gate",
+      "name": "巨日同宮",
+      "group": "補充星系與結構",
+      "reading": "太陽和巨門同守命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 15112,
+      "miss": 1096760,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-07T00:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-07T02:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "jade-in-stone",
+      "name": "石中隱玉",
+      "group": "補充星系與結構",
+      "reading": "採子午巨門獨坐命，再查四正有生年祿、權或科的讀法。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 10402,
+      "miss": 1101470,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-01T16:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-01T18:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "martial-greedy",
+      "name": "武貪同行",
+      "group": "補充星系與結構",
+      "reading": "武曲、貪狼在命宮同度。",
+      "aliases": [
+        "武貪格"
+      ],
+      "source": null,
+      "variant": true,
+      "matched": 15076,
+      "miss": 1096796,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-09T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-09T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "martial-seven-kill",
+      "name": "武殺同宮",
+      "group": "補充星系與結構",
+      "reading": "武曲、七殺同居命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 15422,
+      "miss": 1096450,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T10:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T12:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lian-minister",
+      "name": "廉相同宮",
+      "group": "補充星系與結構",
+      "reading": "廉貞與天相同守命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 16284,
+      "miss": 1095588,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-02T16:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-02T18:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "companion-beam",
+      "name": "同梁同宮",
+      "group": "補充星系與結構",
+      "reading": "天同與天梁同守命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 15422,
+      "miss": 1096450,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T12:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T14:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "fire-greedy-seated",
+      "name": "火貪同宮",
+      "group": "補充星系與結構",
+      "reading": "以火星與貪狼同守命為條件，避開把未達廟旺的盤併入原條。",
+      "aliases": [
+        "火貪格"
+      ],
+      "source": null,
+      "variant": true,
+      "matched": 7694,
+      "miss": 1104178,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-02T00:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-02T02:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "bell-greedy",
+      "name": "鈴貪同宮",
+      "group": "補充星系與結構",
+      "reading": "鈴星、貪狼同守命宮，不以三方見鈴代替同宮。",
+      "aliases": [
+        "鈴貪格"
+      ],
+      "source": null,
+      "variant": true,
+      "matched": 7704,
+      "miss": 1104168,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-01T04:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-01T06:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "flanking-assistants",
+      "name": "左右夾命",
+      "group": "補充星系與結構",
+      "reading": "左輔、右弼分居命宮兩鄰。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 30914,
+      "miss": 1080958,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-03-31T18:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-03-31T20:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "flanking-nobles",
+      "name": "魁鉞夾命",
+      "group": "補充星系與結構",
+      "reading": "天魁、天鉞分居命宮兩鄰。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 37138,
+      "miss": 1074734,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1902-02-08T20:30:00+08:00/female",
+        "pairedContrast": "1902-02-08T22:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "flanking-fire-bell",
+      "name": "火鈴夾命",
+      "group": "補充星系與結構",
+      "reading": "火星、鈴星分居命宮兩鄰。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 23268,
+      "miss": 1088604,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1902-02-08T00:30:00+08:00/female",
+        "pairedContrast": "1902-02-08T02:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "flanking-void",
+      "name": "空劫夾命",
+      "group": "補充星系與結構",
+      "reading": "地空、地劫分居命宮兩鄰。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 30244,
+      "miss": 1081628,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-10-09T10:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-10-09T12:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "blade-flanks-ji",
+      "name": "羊陀夾忌",
+      "group": "補充星系與結構",
+      "reading": "化忌在命，擎羊陀羅分居兩鄰。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 9744,
+      "miss": 1102128,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T12:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T14:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "double-lu",
+      "name": "雙祿朝垣",
+      "group": "補充星系與結構",
+      "reading": "祿存與生年化祿都進命宮四正。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 122374,
+      "miss": 989498,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T04:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T06:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lu-horse",
+      "name": "祿馬交馳",
+      "group": "補充星系與結構",
+      "reading": "祿與天馬分坐命遷，或兩者同坐命宮。本版的祿取祿存或生年化祿。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 49816,
+      "miss": 1062056,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00/female",
+        "miss": "1900-01-31T02:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T02:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "blade-at-noon",
+      "name": "馬頭帶箭（午宮式）",
+      "group": "補充星系與結構",
+      "reading": "另列後世午宮式，命居午而擎羊同守。",
+      "aliases": [
+        "馬頭帶箭"
+      ],
+      "source": null,
+      "variant": true,
+      "matched": 18128,
+      "miss": 1093744,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1906-01-25T16:30:00+08:00/female",
+        "pairedContrast": "1906-01-25T18:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "lian-kill-blade",
+      "name": "廉殺羊",
+      "group": "補充星系與結構",
+      "reading": "廉貞、七殺、擎羊三者同守命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 2408,
+      "miss": 1109464,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1903-02-19T02:30:00+08:00/female",
+        "pairedContrast": "1903-02-19T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "gate-fire-blade",
+      "name": "巨火羊",
+      "group": "補充星系與結構",
+      "reading": "巨門、火星、擎羊三者同守命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 676,
+      "miss": 1111196,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-04-17T14:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-04-17T16:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "bell-chang-tuo-wu",
+      "name": "鈴昌陀武",
+      "group": "補充星系與結構",
+      "reading": "採命宮四正會齊鈴星、文昌、陀羅、武曲的讀法。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 20018,
+      "miss": 1091854,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-01T22:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-02T00:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "literary-pair",
+      "name": "文桂文華",
+      "group": "補充星系與結構",
+      "reading": "文昌與文曲同守命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 15288,
+      "miss": 1096584,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-10-09T06:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-10-09T08:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "assisting-pair",
+      "name": "左右同宮",
+      "group": "補充星系與結構",
+      "reading": "左輔與右弼同守命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 15458,
+      "miss": 1096414,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-04-29T20:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-04-29T22:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "sun-beam-at-mao",
+      "name": "日梁同宮",
+      "group": "補充星系與結構",
+      "reading": "太陽與天梁同守命宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 14186,
+      "miss": 1097686,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T22:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-01T00:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "emperor-noon",
+      "name": "極向離明",
+      "group": "補充星系與結構",
+      "reading": "命在午，紫微獨坐。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 9764,
+      "miss": 1102108,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-06T16:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-06T18:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "emperor-life",
+      "name": "紫微入命",
+      "group": "補充星系與結構",
+      "reading": "直接查命宮的主星清單是否列有紫微。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 92672,
+      "miss": 1019200,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-01T06:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-01T08:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "born-lu-wealth",
+      "name": "化祿入財",
+      "group": "補充星系與結構",
+      "reading": "帶生年化祿的星坐財帛宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 90062,
+      "miss": 1021810,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-01T18:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-02-01T20:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "born-power-career",
+      "name": "化權入官",
+      "group": "補充星系與結構",
+      "reading": "帶生年化權的星坐官祿宮。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 95156,
+      "miss": 1016716,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "machine-moon-three",
+      "name": "機月同梁三星會",
+      "group": "補充星系與結構",
+      "reading": "命宮四正恰有天機、太陰、天同、天梁其中三顆。四顆到齊另見機月同梁。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 185862,
+      "miss": 926010,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T06:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T08:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "assistants-meet",
+      "name": "輔弼同會",
+      "group": "補充星系與結構",
+      "reading": "左輔與右弼都在命宮四正。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 247130,
+      "miss": 864742,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T08:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T10:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "nobles-meet",
+      "name": "魁鉞同會",
+      "group": "補充星系與結構",
+      "reading": "天魁與天鉞都在命宮四正。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 213004,
+      "miss": 898868,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T02:30:00+08:00/female",
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "pairedContrast": "1900-01-31T04:30:00+08:00/female"
+      }
+    },
+    {
+      "id": "ke-power",
+      "name": "科權雙會",
+      "group": "補充星系與結構",
+      "reading": "帶生年化科與化權的兩顆星均落命宮四正。",
+      "aliases": [],
+      "source": null,
+      "variant": true,
+      "matched": 120818,
+      "miss": 991054,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00/female",
+        "matched": "1901-02-20T04:30:00+08:00/female",
+        "pairedContrast": "1901-02-20T06:30:00+08:00/female"
+      }
+    }
+  ],
+  "signatures": {
+    "天相、武曲": 14186,
+    "七殺、廉貞": 15664,
+    "天梁": 47970,
+    "太陰": 45846,
+    "天府、廉貞": 14162,
+    "七殺、武曲": 15422,
+    "天同、天梁": 15422,
+    "空宮": 182908,
+    "七殺": 46502,
+    "天府": 46152,
+    "天梁、太陽": 14186,
+    "天同、巨門": 14112,
+    "貪狼": 46488,
+    "七殺、紫微": 15104,
+    "天梁、天機": 15104,
+    "天同": 48024,
+    "天相": 46192,
+    "巨門": 47420,
+    "天相、紫微": 16022,
+    "廉貞、破軍": 15078,
+    "破軍": 46444,
+    "天相、廉貞": 16284,
+    "廉貞、貪狼": 15398,
+    "天機、巨門": 16036,
+    "太陰、太陽": 16036,
+    "天府、武曲": 16036,
+    "太陽": 47372,
+    "天府、紫微": 16286,
+    "破軍、紫微": 15428,
+    "天機": 45888,
+    "武曲": 16292,
+    "廉貞": 15996,
+    "紫微": 14166,
+    "太陽、巨門": 15112,
+    "天機、太陰": 15666,
+    "武曲、貪狼": 15076,
+    "天同、太陰": 15076,
+    "武曲、破軍": 15650,
+    "紫微、貪狼": 15666
+  },
+  "years": [
+    {
+      "year": 1900,
+      "file": "1900.patterns.jsonl.gz",
+      "charts": 8040,
+      "bytes": 57172,
+      "sha256": "d87f67623e3dc01baeaa54d1d68103e98e901fdab35774184fbc499e681fa23f"
+    },
+    {
+      "year": 1901,
+      "file": "1901.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63329,
+      "sha256": "d2dfc80228ecccb70c9777ab327856ae4d2ac284ab681f0c838803e8cf3646ce"
+    },
+    {
+      "year": 1902,
+      "file": "1902.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62509,
+      "sha256": "6540ea5f27fce9087312bab1ab4d7d15bc4ef99cdc87d7bf9a2d42107a3523ec"
+    },
+    {
+      "year": 1903,
+      "file": "1903.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62066,
+      "sha256": "414a754967a95ad6a5e551f783e8bbc22ed18bf5fe0ade07d34e6b909b27129e"
+    },
+    {
+      "year": 1904,
+      "file": "1904.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 66301,
+      "sha256": "3797c821822384db6280cfe2364a90b0d89b8dfe1d749d5c41e97f76516a8809"
+    },
+    {
+      "year": 1905,
+      "file": "1905.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62073,
+      "sha256": "f8fbb38986767ce3f3bf2990580ce982fec3929eac32d6f866e2bdfcbde0972b"
+    },
+    {
+      "year": 1906,
+      "file": "1906.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63562,
+      "sha256": "d754e41004d0b92a3eed5299e6952acad213656498b12e985f3c2aa953a52493"
+    },
+    {
+      "year": 1907,
+      "file": "1907.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63821,
+      "sha256": "e4efed74ec433247f3cf5f423a3a97550e97d1350d1cdf2a29e505b4af208d41"
+    },
+    {
+      "year": 1908,
+      "file": "1908.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62814,
+      "sha256": "14a8daf3f53bd72f0b62ee617822dc68a6ec686503564d0e436630c54c38a69f"
+    },
+    {
+      "year": 1909,
+      "file": "1909.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 60943,
+      "sha256": "ba56b5b36988b27aeadbedd7aa03c4fff03909582f5b872cea249ee79e010447"
+    },
+    {
+      "year": 1910,
+      "file": "1910.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62854,
+      "sha256": "50b03c044a733ddc297d38428c9ba0dabd2cd7d217f01bb9333c07678a10eb06"
+    },
+    {
+      "year": 1911,
+      "file": "1911.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 64891,
+      "sha256": "fb8accba0dc36274138466a718c6a6611c165c49c39d14cef738a402fd70297f"
+    },
+    {
+      "year": 1912,
+      "file": "1912.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63574,
+      "sha256": "0b53179b04d868520b664e50f3e8891f33ef6717903e04029367fc0bd43cd433"
+    },
+    {
+      "year": 1913,
+      "file": "1913.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61699,
+      "sha256": "73a402dc81e3939ddc664b265c83b1e45a33e0b80b07cc9810e2e122208aa66b"
+    },
+    {
+      "year": 1914,
+      "file": "1914.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65460,
+      "sha256": "2a68688d81f1eb30a1cebe99c39729acb751ac525fd8ea86e28132d9b4a8a0ea"
+    },
+    {
+      "year": 1915,
+      "file": "1915.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62031,
+      "sha256": "cdcc6bd8f0f143bf047d7daae033e755e4400e3a7b25c33c44f525c443e746f8"
+    },
+    {
+      "year": 1916,
+      "file": "1916.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 64351,
+      "sha256": "7eb862955b35d0c2a7b6e45ec899b74d513dfa4388f0f7cb1cf05e0b76b3f885"
+    },
+    {
+      "year": 1917,
+      "file": "1917.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63449,
+      "sha256": "dea6c471dd7af3ed12f7d3e2d3fe5f79b576f8f326bb002a4308d6c3dea187d6"
+    },
+    {
+      "year": 1918,
+      "file": "1918.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61919,
+      "sha256": "31bf9bbd7fa911eb62fb42cb76108ac50b79d18b0f742944c4705f2a2bf33b7f"
+    },
+    {
+      "year": 1919,
+      "file": "1919.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62057,
+      "sha256": "bdb99204e2aeef9fb49ec4db17b688e3a654081480b7fe0116e4f1b8601ed48c"
+    },
+    {
+      "year": 1920,
+      "file": "1920.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62547,
+      "sha256": "2e80a2ea903a1a77935857b389ae0de7ee4db15c0628c8f1bd56410ed27197cd"
+    },
+    {
+      "year": 1921,
+      "file": "1921.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63381,
+      "sha256": "92eb23be40b12c585ef850d2af9c7e17280941b3bd9f63e1ee36886ef59cbf7f"
+    },
+    {
+      "year": 1922,
+      "file": "1922.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62789,
+      "sha256": "5b198b3161391dd6f9fe1c32790ee1c06f905a07dfa09cc69d05f763cee6442e"
+    },
+    {
+      "year": 1923,
+      "file": "1923.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61532,
+      "sha256": "367c716e57552cd458e7b76990ab8153204ae83d4fdc68cf0cb024f79eb8de97"
+    },
+    {
+      "year": 1924,
+      "file": "1924.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 64591,
+      "sha256": "a834578f9f65942256ec68f7e705ae7ae69bff8fe89353b91488a6b15deb810d"
+    },
+    {
+      "year": 1925,
+      "file": "1925.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62570,
+      "sha256": "8c85afa81eca42c640c0a2491561c499142578219235702a9f811fa808f0759b"
+    },
+    {
+      "year": 1926,
+      "file": "1926.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63858,
+      "sha256": "020626cbb9db9eb52fc398ec3f99d0bc2d12f15445519a286beb63621f109a6d"
+    },
+    {
+      "year": 1927,
+      "file": "1927.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63954,
+      "sha256": "a73c83392a9f2c02ffd2225521b71c5e556ab0039620a4b701f565f028dd8a38"
+    },
+    {
+      "year": 1928,
+      "file": "1928.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62311,
+      "sha256": "e2415b8cfc83602d6db3f3b8afe82d1f776ad8f4a483112150841893b34c8a86"
+    },
+    {
+      "year": 1929,
+      "file": "1929.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63268,
+      "sha256": "05e69e8e2f714a1dac1cbecd3bfaf63be98ae33f65c6e87ed69515092252553c"
+    },
+    {
+      "year": 1930,
+      "file": "1930.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62601,
+      "sha256": "2c2ecea6bf14bb71d00976050ebb02295d63d08b9df133c9ab07251821e9ca70"
+    },
+    {
+      "year": 1931,
+      "file": "1931.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65101,
+      "sha256": "cdf53ae45abec630197fc74b475c841756da19faab0fa1b6f6e562e9b61bafa4"
+    },
+    {
+      "year": 1932,
+      "file": "1932.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63409,
+      "sha256": "a4d432a9884708437e1a7cf40528f07bc091856aff4f95c48571794d99c56cda"
+    },
+    {
+      "year": 1933,
+      "file": "1933.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62797,
+      "sha256": "a1cc67737b81d2a77c3729e45d9e6bd20112c881ef82a032ee247e9610e27b44"
+    },
+    {
+      "year": 1934,
+      "file": "1934.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65592,
+      "sha256": "81d0a407dd57061ec7178cd1c06cfe38f4d279ba0743c691fdb1fbaf5c67d505"
+    },
+    {
+      "year": 1935,
+      "file": "1935.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61810,
+      "sha256": "7155e34ea2dbc95d7781396d1c59f62f8ff462717803844cd337e07912a9b9a0"
+    },
+    {
+      "year": 1936,
+      "file": "1936.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63583,
+      "sha256": "f1e22e4e1b6b6c753b7a879934d3ea61103be6dd96962f51a9febc43acd86849"
+    },
+    {
+      "year": 1937,
+      "file": "1937.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62771,
+      "sha256": "45545527db8373dd3d7616e85f70f71a792613a6d4df21e1e659a08d419d62f3"
+    },
+    {
+      "year": 1938,
+      "file": "1938.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62476,
+      "sha256": "971524bfd5b57a1884d227f811ae84b325c3d9f196748748978c5df2dbdde294"
+    },
+    {
+      "year": 1939,
+      "file": "1939.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62297,
+      "sha256": "09380bcfcbe81ae96ab4fca5b9ecc310b303a0929f1b6f1393fb8578e222377c"
+    },
+    {
+      "year": 1940,
+      "file": "1940.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62803,
+      "sha256": "4093932b413146da6966f21976b5033884b8aeb61c4064f6405705b1c861ba05"
+    },
+    {
+      "year": 1941,
+      "file": "1941.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63638,
+      "sha256": "50926a0d1faed202ca68fce2bbe8124c6ccf454c5f538c7d0efb4785a658df5a"
+    },
+    {
+      "year": 1942,
+      "file": "1942.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63341,
+      "sha256": "dd2b0d322dc0c6e043592b1aba3d2391b91879ad170b75872ca7ff16a6138457"
+    },
+    {
+      "year": 1943,
+      "file": "1943.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61236,
+      "sha256": "c18376406f2d92a14da271ca2a261cd680530e241c4fea0747cb13c24a548ae6"
+    },
+    {
+      "year": 1944,
+      "file": "1944.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 64301,
+      "sha256": "ce6836edeb74bb15595d4cd124fb34edc1d859f2b7ae2a664e25b993b1a062a9"
+    },
+    {
+      "year": 1945,
+      "file": "1945.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61494,
+      "sha256": "fb8af508cb0fe1b29a4d43e82188dc914fb62c8341163a0e78fbbd433e03ad6a"
+    },
+    {
+      "year": 1946,
+      "file": "1946.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63563,
+      "sha256": "887521cf940803a730f4433bae0e9b1e8ecce326a13487640faf5627fc6a05a5"
+    },
+    {
+      "year": 1947,
+      "file": "1947.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63917,
+      "sha256": "8287a291f75472a095f0825b9d9ca96047b4bdbe20d06d5ebcdd6b74512bf062"
+    },
+    {
+      "year": 1948,
+      "file": "1948.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 61862,
+      "sha256": "345ecd8822fcca7cdefa33430a7bcd553a33c48f161069eff9eb9b1f4ecca36c"
+    },
+    {
+      "year": 1949,
+      "file": "1949.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 60955,
+      "sha256": "b9d2bb91ca6a06ddc7bf38fef938f8f925adb1af91e7b20d8ba8dd91c16cfb4a"
+    },
+    {
+      "year": 1950,
+      "file": "1950.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62705,
+      "sha256": "40386443ba39f4ae3030b9266bb77039ca24104434c896d74134bf67e3f5770d"
+    },
+    {
+      "year": 1951,
+      "file": "1951.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65061,
+      "sha256": "35a393bed3730260515ee1c05398812540b2e0645064d5e77d5d8e4f0f927c7f"
+    },
+    {
+      "year": 1952,
+      "file": "1952.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63184,
+      "sha256": "5f888f83a8c39df87868807302def8227cf33c8daface05b547b93acb52f1080"
+    },
+    {
+      "year": 1953,
+      "file": "1953.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61724,
+      "sha256": "21ac9ea888c2749e5e623c88044c8b64619eab1e092961ebc0ed20930ed9a329"
+    },
+    {
+      "year": 1954,
+      "file": "1954.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65646,
+      "sha256": "e272c992939cd9b66a64208f8a865758dcfececa4a05545b7736133ab2541f04"
+    },
+    {
+      "year": 1955,
+      "file": "1955.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62717,
+      "sha256": "a60ebbb4982fde1cf0c52cb75ad6cc7685707ba467a4850a8c368575ac3f25a9"
+    },
+    {
+      "year": 1956,
+      "file": "1956.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63710,
+      "sha256": "8f3bf27c5c74597a1cd3ea4444c50c3f01adbe65167111fe981c335dd38e7b0f"
+    },
+    {
+      "year": 1957,
+      "file": "1957.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62617,
+      "sha256": "d5b27b82e4d000acf6e7d9a894ff74b67f0dba79764bd38271f0fa1374146346"
+    },
+    {
+      "year": 1958,
+      "file": "1958.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61818,
+      "sha256": "e469b136061e3c1c2214a42afc642b6af294538aeca349053042dbe3b70ebcf3"
+    },
+    {
+      "year": 1959,
+      "file": "1959.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63756,
+      "sha256": "ddd7983bbb1f6627e2d9c08923a47f7881e14bb75b35469d13eec78316e26865"
+    },
+    {
+      "year": 1960,
+      "file": "1960.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62274,
+      "sha256": "5a096bb4d782424baa5fdf4b3f18657c180bc816f2900fcca4cf1a0fd5de00ac"
+    },
+    {
+      "year": 1961,
+      "file": "1961.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63327,
+      "sha256": "29599aef5dd07d9c38695fe0a6bdd1128cd51c4d2000eea3c03080fbc5b539e4"
+    },
+    {
+      "year": 1962,
+      "file": "1962.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62498,
+      "sha256": "53e20e16f4365026b1a48149b0fb9269eb2be875743312378b40218bbc1a40aa"
+    },
+    {
+      "year": 1963,
+      "file": "1963.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62260,
+      "sha256": "d92e0e57f12af7ff35cbbaa4e19e9b32c493e6647540d6958dc9998459b07d3f"
+    },
+    {
+      "year": 1964,
+      "file": "1964.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 66464,
+      "sha256": "c1ad8945499d99ee1e7ba6bf3d2b24839a25c9afb810fa1ba51539781991dfe8"
+    },
+    {
+      "year": 1965,
+      "file": "1965.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61882,
+      "sha256": "249f4757cc0b429b6a4dc547684fd494ec897431514f9ff207e66cf68d976e57"
+    },
+    {
+      "year": 1966,
+      "file": "1966.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63394,
+      "sha256": "6cb9755be7747944b4e26c0cc0cf2832649810fb4949a3253c45f1dfd2176661"
+    },
+    {
+      "year": 1967,
+      "file": "1967.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63821,
+      "sha256": "a66dedbe1984c89ab59cd5b219414628ec714c01a369c72eedc4346055924275"
+    },
+    {
+      "year": 1968,
+      "file": "1968.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62412,
+      "sha256": "f9516c584668474c6dae1d97daf78ee2237ef608000b110d9e89f118002ae8bb"
+    },
+    {
+      "year": 1969,
+      "file": "1969.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61275,
+      "sha256": "d5f16174ec2e38a9f71f972ca5b88fd82f5d0192af93582d47abd2f754d75930"
+    },
+    {
+      "year": 1970,
+      "file": "1970.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62777,
+      "sha256": "6d332cdaaedaf9511f8296e0de715892a55af4f432852305096d7f5bab39832a"
+    },
+    {
+      "year": 1971,
+      "file": "1971.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65077,
+      "sha256": "570c3b575fcdcc2c0f972d425605b590a54d5e5e453b5749f86e027053a96e5b"
+    },
+    {
+      "year": 1972,
+      "file": "1972.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63504,
+      "sha256": "f84ee42cc1b7a8b7c436875462e19fded8a1d8cf70e9ca772065a76eb4de8aac"
+    },
+    {
+      "year": 1973,
+      "file": "1973.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61771,
+      "sha256": "653d718b2bd823ea1c5b86b00273052288af059b9e9ac653cbfffc3f941af1c1"
+    },
+    {
+      "year": 1974,
+      "file": "1974.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65750,
+      "sha256": "2be0f8a30c73fe5cd1e0cd65cbfd3fb73a3664c924baad6598f4c35ca2c1cd06"
+    },
+    {
+      "year": 1975,
+      "file": "1975.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61858,
+      "sha256": "b46a13239cd757e214aaaedc0e1f5458f0b1ae1a00794ccf3f2e4dfbfb743890"
+    },
+    {
+      "year": 1976,
+      "file": "1976.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 64330,
+      "sha256": "4668e9e9aaead8e78cdccf8dfefc0c09842dd2ec16bbfb93f23218977ee52fd9"
+    },
+    {
+      "year": 1977,
+      "file": "1977.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63384,
+      "sha256": "b38e064c8d9482e7a8eab6c4bfde0335c964a8ab8e8472c69bb884f3d56b4887"
+    },
+    {
+      "year": 1978,
+      "file": "1978.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61925,
+      "sha256": "9fe3161aebce527de8fdca1e2f129904f2c49cdf6d172c9cebd908d01cbc2279"
+    },
+    {
+      "year": 1979,
+      "file": "1979.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61744,
+      "sha256": "362513a17fc3040492af30ec8c85ca374aacb36c89f349d95c475a17cbeb0c54"
+    },
+    {
+      "year": 1980,
+      "file": "1980.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62557,
+      "sha256": "3c0ee6d5a14f749194f9afca8fbb6e56375812a74573e0ae4b881686e240fad3"
+    },
+    {
+      "year": 1981,
+      "file": "1981.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63580,
+      "sha256": "3e18077ee20bc8b7dca85a369e912f8494cf9c30ee057e74c97106a6e80b6e0b"
+    },
+    {
+      "year": 1982,
+      "file": "1982.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62861,
+      "sha256": "fb41f438092486b1760ee0fd493c62bef4add343c6f3c8ae2f4f543070700c13"
+    },
+    {
+      "year": 1983,
+      "file": "1983.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61455,
+      "sha256": "3f73a05dad72c8d00973ceef525ee2282b6c6caf7a5d677abfbac0bfe63d1283"
+    },
+    {
+      "year": 1984,
+      "file": "1984.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 64345,
+      "sha256": "5b0d45d5c0143e5986d4c8f9c528db42585b7f2147bc660583fa4d90e64ea0d4"
+    },
+    {
+      "year": 1985,
+      "file": "1985.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62915,
+      "sha256": "91d44d421f03cf865ca474112edcb87ae1802758b2a377736ea8834ad1d5afb1"
+    },
+    {
+      "year": 1986,
+      "file": "1986.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63794,
+      "sha256": "a06e260d56132305cdf4d95ce0e7ab219a3f7fd42d7e3cafe51f15c959896085"
+    },
+    {
+      "year": 1987,
+      "file": "1987.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63508,
+      "sha256": "a56436e2c490936398ebec6bfec7f2739c8cdbf4392f83512403f327837fd8a2"
+    },
+    {
+      "year": 1988,
+      "file": "1988.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62603,
+      "sha256": "8bfc2dc0d02c0f2b8f86c30fb9075b1a9b24add4c5fc852148c9e9a574a7a097"
+    },
+    {
+      "year": 1989,
+      "file": "1989.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63286,
+      "sha256": "c1f9fd06b58cc820451fca4f01604d5f1503f6d9459cffe869aed47c4725d8dd"
+    },
+    {
+      "year": 1990,
+      "file": "1990.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62789,
+      "sha256": "27701ee20089f64656a446c0248fda88c0e839a29c182d96bae18891a00abb91"
+    },
+    {
+      "year": 1991,
+      "file": "1991.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65183,
+      "sha256": "1afa9b96ebc848cc72bc244f2bbc79d598e449042d59671b74cef330868999d8"
+    },
+    {
+      "year": 1992,
+      "file": "1992.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63445,
+      "sha256": "05f4f3d974f175a7c6557d1bb1d3658e735543120c0047d38b3db3173fb62f27"
+    },
+    {
+      "year": 1993,
+      "file": "1993.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62823,
+      "sha256": "80297e72e36996f910980493104f5b61dee219b1a18aa83d47f1bf74ad375622"
+    },
+    {
+      "year": 1994,
+      "file": "1994.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65591,
+      "sha256": "1821efd1a386c1efda191583b82438d3410bcb9da0d76fd864bddaf7798a82bb"
+    },
+    {
+      "year": 1995,
+      "file": "1995.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61493,
+      "sha256": "302b9e8e6a0a73eef57cc503a987f7959006138c0db86dc4525884297853a881"
+    },
+    {
+      "year": 1996,
+      "file": "1996.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63565,
+      "sha256": "f4165bb3aa7b99d28b0d26c5de2af0d412faa16ee645d232f633452734f2a396"
+    },
+    {
+      "year": 1997,
+      "file": "1997.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62721,
+      "sha256": "fc896f6e1c82d2288d7d103087f4c08303397b6366f6d62d3f3589b8b7819631"
+    },
+    {
+      "year": 1998,
+      "file": "1998.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62641,
+      "sha256": "cc5e3d3538e8c5d90b58dd3938d7fd83d16e57c52e3f46c368769f5f1c188a76"
+    },
+    {
+      "year": 1999,
+      "file": "1999.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62253,
+      "sha256": "7a58677d61c8ab1170eea0ab4dfc45c0b2878092b2c8b44467eb2bd586d2b340"
+    },
+    {
+      "year": 2000,
+      "file": "2000.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62905,
+      "sha256": "4d7cff2ea228645fd73135d5803ab78e5f0ee5f6bbca670ac712adf6d9ca1f14"
+    },
+    {
+      "year": 2001,
+      "file": "2001.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63683,
+      "sha256": "9ebd1f5fb817aa3ff0a9ec79671c7b1d08fef0c30d653922ac459035105557f3"
+    },
+    {
+      "year": 2002,
+      "file": "2002.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63296,
+      "sha256": "3aaed0a3f233cfcf21f294176e58363dfefc4fb0d643cbf52dbc88f412e313fb"
+    },
+    {
+      "year": 2003,
+      "file": "2003.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61028,
+      "sha256": "1029c0046d2ec70f7cd5406368e18f9499d97315deba4307dc7183eedc1286b2"
+    },
+    {
+      "year": 2004,
+      "file": "2004.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 64391,
+      "sha256": "d008b58a4cc55775e66aa167d5d4e6f975dac6bd7b6058ea598f00fe5a714e6c"
+    },
+    {
+      "year": 2005,
+      "file": "2005.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61502,
+      "sha256": "78a05da7742e5ffa76538e6737802f84c7c7e6cd4c11eafc82f78371303eb090"
+    },
+    {
+      "year": 2006,
+      "file": "2006.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63261,
+      "sha256": "932ed439093817e7c6de8f9887e62078c221be2ed02fc549de92f7f4d8d7bd89"
+    },
+    {
+      "year": 2007,
+      "file": "2007.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63917,
+      "sha256": "7bc75ecccd124af76b80767514a8ddcb9c4df6693f6103bd3780e6d9848bd0c6"
+    },
+    {
+      "year": 2008,
+      "file": "2008.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 61858,
+      "sha256": "fbf213f4afc2f278c01e9ed9d6b5a15110f0cb2b64cbd45adcf9000810bf4575"
+    },
+    {
+      "year": 2009,
+      "file": "2009.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 60794,
+      "sha256": "a19cce16cba2721fdf77b7b65014ab4d8a55b48d7e8fef9efb4b414e096388bb"
+    },
+    {
+      "year": 2010,
+      "file": "2010.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62839,
+      "sha256": "d2f21ca6aa44d78adabae66ef9f0cadcafc6b1845003ab88f030b110f4a39a53"
+    },
+    {
+      "year": 2011,
+      "file": "2011.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65099,
+      "sha256": "7e7563ea78897a12ac2a91cb5f516ebe9181a5df3ec397a543e3534f84fa47a8"
+    },
+    {
+      "year": 2012,
+      "file": "2012.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63308,
+      "sha256": "190108c286ba0daad2a11154cdc8496a34638e96083b20dcb92a757df407d8f1"
+    },
+    {
+      "year": 2013,
+      "file": "2013.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61646,
+      "sha256": "58c582041d5595d69f9ec75d2fd686864375e2a229f65b7d2db02120830fdd24"
+    },
+    {
+      "year": 2014,
+      "file": "2014.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 65662,
+      "sha256": "71218af7e4cd9e378f551cf16859b42acd5e4de7c4d6e12f8f70ce69593cb8e0"
+    },
+    {
+      "year": 2015,
+      "file": "2015.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63019,
+      "sha256": "2e183867150daa6631324de43a63b5090cb9dd1c9f0db710026e5ed5440d6542"
+    },
+    {
+      "year": 2016,
+      "file": "2016.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 63636,
+      "sha256": "700a527b572ac9637dee5472947554d314ff3f30d56f6a3b6cf3ba71364c1ab9"
+    },
+    {
+      "year": 2017,
+      "file": "2017.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62577,
+      "sha256": "c8e98b7d17fc5bc5b26a17a963d5b567d2cb17bf84d43521ddb8550b8ae0b8fd"
+    },
+    {
+      "year": 2018,
+      "file": "2018.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61802,
+      "sha256": "d675adbe0c4632188b4260aef56a6a01c9c270183f38a76a543b6f3b86acea34"
+    },
+    {
+      "year": 2019,
+      "file": "2019.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63919,
+      "sha256": "fb19031b59a890d2eea9b9f3818987ab1a761ac7c9e945ffa6faa2dcdb5af3a5"
+    },
+    {
+      "year": 2020,
+      "file": "2020.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 62516,
+      "sha256": "cb212a36f6c25bb0d5252d7b445c0dcff16324fc708b31e0fda586d3b3c0c6bc"
+    },
+    {
+      "year": 2021,
+      "file": "2021.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 63400,
+      "sha256": "fd146068d382acb94c1e00af37c4b40fc25237d3845eed29f73e28a4ba8b635d"
+    },
+    {
+      "year": 2022,
+      "file": "2022.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62433,
+      "sha256": "505bed2e81af1c36307953a293367ec6e426f41782540f7e5467730de307deb2"
+    },
+    {
+      "year": 2023,
+      "file": "2023.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 62094,
+      "sha256": "8c164b37f97ec968476aaca98c39d20da7010709a10c33a4cfaaae7fd53f3628"
+    },
+    {
+      "year": 2024,
+      "file": "2024.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 66409,
+      "sha256": "3a7713006d4ab6ea44369509b082bb4da09f6a7edda392546d4607d9a9294f6f"
+    },
+    {
+      "year": 2025,
+      "file": "2025.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 61356,
+      "sha256": "92a053d9553c1ca734c582527a6cf1cbb886aa6a00da60fc980c85c183f307a4"
+    },
+    {
+      "year": 2026,
+      "file": "2026.patterns.jsonl.gz",
+      "charts": 8088,
+      "bytes": 58755,
+      "sha256": "4e102de1012268eeababe7a461d42ec7420071f855640b204b195c5af324e43b"
+    }
+  ],
+  "signatureExamples": {
+    "天相、武曲": "1900-01-31T00:30:00+08:00/female",
+    "七殺、廉貞": "1900-01-31T02:30:00+08:00/female",
+    "天梁": "1900-01-31T04:30:00+08:00/female",
+    "太陰": "1900-01-31T06:30:00+08:00/female",
+    "天府、廉貞": "1900-01-31T08:30:00+08:00/female",
+    "七殺、武曲": "1900-01-31T10:30:00+08:00/female",
+    "天同、天梁": "1900-01-31T12:30:00+08:00/female",
+    "空宮": "1900-01-31T14:30:00+08:00/female",
+    "七殺": "1900-01-31T16:30:00+08:00/female",
+    "天府": "1900-01-31T18:30:00+08:00/female",
+    "天梁、太陽": "1900-01-31T22:30:00+08:00/female",
+    "天同、巨門": "1900-02-01T02:30:00+08:00/female",
+    "貪狼": "1900-02-01T04:30:00+08:00/female",
+    "七殺、紫微": "1900-02-01T06:30:00+08:00/female",
+    "天梁、天機": "1900-02-01T08:30:00+08:00/female",
+    "天同": "1900-02-01T10:30:00+08:00/female",
+    "天相": "1900-02-01T14:30:00+08:00/female",
+    "巨門": "1900-02-01T16:30:00+08:00/female",
+    "天相、紫微": "1900-02-01T20:30:00+08:00/female",
+    "廉貞、破軍": "1900-02-01T22:30:00+08:00/female",
+    "破軍": "1900-02-02T08:30:00+08:00/female",
+    "天相、廉貞": "1900-02-02T16:30:00+08:00/female",
+    "廉貞、貪狼": "1900-02-02T18:30:00+08:00/female",
+    "天機、巨門": "1900-02-02T22:30:00+08:00/female",
+    "太陰、太陽": "1900-02-03T02:30:00+08:00/female",
+    "天府、武曲": "1900-02-03T04:30:00+08:00/female",
+    "太陽": "1900-02-03T08:30:00+08:00/female",
+    "天府、紫微": "1900-02-04T00:30:00+08:00/female",
+    "破軍、紫微": "1900-02-04T02:30:00+08:00/female",
+    "天機": "1900-02-04T04:30:00+08:00/female",
+    "武曲": "1900-02-04T08:30:00+08:00/female",
+    "廉貞": "1900-02-05T12:30:00+08:00/female",
+    "紫微": "1900-02-06T16:30:00+08:00/female",
+    "太陽、巨門": "1900-02-07T00:30:00+08:00/female",
+    "天機、太陰": "1900-02-09T00:30:00+08:00/female",
+    "武曲、貪狼": "1900-02-09T02:30:00+08:00/female",
+    "天同、太陰": "1900-02-09T04:30:00+08:00/female",
+    "武曲、破軍": "1900-02-09T06:30:00+08:00/female",
+    "紫微、貪狼": "1900-02-09T22:30:00+08:00/female"
+  }
+}

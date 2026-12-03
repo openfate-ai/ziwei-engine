@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="docs/figures/hero-zh-small-dark.webp">
   <source media="(max-width: 700px)" srcset="docs/figures/hero-zh-small.webp">
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/hero-zh-dark.webp">
-  <img src="docs/figures/hero-zh.webp" width="100%" alt="OpenFate 紫微斗数引擎 v0.2.0。十二宫、十四主星、111 万张命盘库。">
+  <img src="docs/figures/hero-zh.webp" width="100%" alt="OpenFate 紫微斗数引擎 v0.3.0。十二宫、十四主星、111 万张命盘库。">
 </picture>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://openfate-ai.github.io/ziwei-engine/"><img alt="Online reader" src="https://img.shields.io/badge/reader-online-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
 </p>
 
-<p align="center"><a href="https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life"><strong>在线读盘</strong></a>　·　<a href="docs/palaces.md">十二宫读盘课</a>　·　<a href="https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0">下载命盘库</a>　·　<a href="#developer">开发手册</a>　·　<a href="README.md">繁體中文</a>　·　<a href="README.en.md">English</a></p>
+<p align="center"><a href="https://openfate-ai.github.io/ziwei-engine/#date=2000-08-16&hour=4&gender=female&chapter=life"><strong>在线读盘</strong></a>　·　<a href="docs/palaces.md">十二宫读盘课</a>　·　<a href="https://github.com/openfate-ai/ziwei-engine/releases/tag/corpus-v1.0.0">下载命盘库</a>　·　<a href="#pattern-atlas">83 条紫微格局</a>　·　<a href="#developer">开发手册</a>　·　<a href="README.md">繁體中文</a>　·　<a href="README.en.md">English</a></p>
 
 <p align="center"><em>安星算法、时制与判读规则全部公开：可以查证，可以改写，也可以重算整个命盘库。</em></p>
 
@@ -47,6 +47,16 @@
 打开第一张的 `palaces[4]`，可以找到紫微，再沿着 `opposite` 读迁移宫。四化也各附 JSON Pointer，可以从「化权」直接查到哪一宫、哪一颗星。[寅时原盘](examples/yin.json) · [卯时原盘](examples/mao.json) · [按步骤对读](docs/method.md) · [逐步对读两张盘](corpus/READ_A_CHART.md)
 
 </details>
+
+<a id="pattern-atlas"></a>
+
+## 83 条紫微格局
+
+《紫微斗数全书》卷一的定富、定贵、定贫贱、定杂四份表共 49 条，另收 34 种常查星系。选“科权禄拱”，可以逐宫核对三颗化星，查看全库有多少样本满足条件，再切到相近时辰的对照盘。“衣锦还乡”和“水上驾星”各有一项需要本人补充资料。
+
+[打开图鉴](https://openfate-ai.github.io/ziwei-engine/atlas/) · [下载年度判格索引](https://github.com/openfate-ai/ziwei-engine/releases/tag/patterns-v1.0.0) · [重算全库](atlas/)
+
+**三颗星还在一起，为什么君臣庆会不成立了？** 1900 年 5 月 8 日女盘，20:30 的紫微、左辅、右弼同守未宫，此时未宫是命宫。到 22:30，三颗星仍在未，未宫却成了父母宫，已经不符合〈定贵局〉的同守命宫条件。[20:30 成例](https://openfate-ai.github.io/ziwei-engine/atlas/#rule=court-assembly&id=1900-05-08T20%3A30%3A00%2B08%3A00%2Ffemale) · [22:30 对照](https://openfate-ai.github.io/ziwei-engine/atlas/#rule=court-assembly&id=1900-05-08T22%3A30%3A00%2B08%3A00%2Ffemale)
 
 <a id="contents"></a>
 
@@ -102,8 +112,8 @@
 已有 Node.js 20 或更新版本，可以把 SDK 装进自己的项目。
 
 ```sh
-curl -fLO https://github.com/openfate-ai/ziwei-engine/releases/download/v0.2.0/openfate-ziwei-engine-0.2.0.tgz
-npm install ./openfate-ziwei-engine-0.2.0.tgz
+curl -fLO https://github.com/openfate-ai/ziwei-engine/releases/download/v0.3.0/openfate-ziwei-engine-0.3.0.tgz
+npm install ./openfate-ziwei-engine-0.3.0.tgz
 ```
 
 在项目根目录运行以下 JavaScript。安装独立套件后，把 `require('.')` 换成 `require('@openfate/ziwei-engine')`。
@@ -156,6 +166,7 @@ npm run example
 
 | 日期 | 版本 | 内容 |
 | :-- | :-- | :-- |
+| 2026‑12‑03 | SDK v0.3.0 | 83 条紫微格局 · [Atlas](https://openfate-ai.github.io/ziwei-engine/atlas/) |
 | 2026‑12‑03 | SDK v0.2.0 | 13 章繁中解读，每章附规则分支与盘面引用；按命盘库 ID 重现已发布章节；在线阅读器 |
 | 2026‑12‑03 | 命盘库 v1.0.0 | 1900–2026 年 1,111,872 张盘、14,454,336 章，按年分 127 份 |
 | 2026‑12‑03 | SDK v0.1.2 | 内附 iztro 2.5.8 原始安星程序与授权，其余依赖改由 npm 安装 |

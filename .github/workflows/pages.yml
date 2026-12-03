@@ -2,7 +2,7 @@ name: Publish chart reader
 on:
   push:
     branches: [main]
-    paths: ['web/**', 'src/**', 'corpus/profile.cjs', 'scripts/build-reader.cjs', 'package.json', 'npm-shrinkwrap.json', '.github/workflows/pages.yml']
+    paths: ['web/**', 'src/**', 'atlas/**', 'corpus/profile.cjs', 'scripts/build-reader.cjs', 'package.json', 'npm-shrinkwrap.json', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read

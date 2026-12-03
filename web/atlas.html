@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>紫微格局圖鑑 · OpenFate</title>
+    <meta name="description" content="查閱 83 條紫微格局，逐宮核對成例和對照盤。" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="atlas.css" />
+    <script defer src="atlas.js"></script>
+  </head>
+  <body class="ziwei">
+    <a class="skip" href="#rule">跳到格局選擇</a>
+    <header>
+      <a class="wordmark" href="../">OpenFate <small>命盤典藏</small></a
+      ><a href="../">十三章讀盤</a>
+    </header>
+    <main>
+      <section class="mast">
+        <h1>紫微格局圖鑑</h1>
+        <p>同樣叫「會」，同宮、三合與對宮各有位置。選一個格局，看看哪顆星落在哪裡才算成立。</p>
+      </section>
+      <div class="atlas-layout">
+        <section class="catalog">
+          <label for="rule">選擇格局</label
+          ><select id="rule"></select>
+          <p class="eyeline" id="group"></p>
+          <h2 id="ruleName"></h2>
+          <p id="reading"></p>
+          <p class="tally"><strong id="score"></strong> <small id="pool"></small></p>
+          <p id="extra" class="quiet"></p>
+          <div class="actions" id="examples"></div>
+          <div class="sources" id="source"></div>
+        </section>
+        <section class="specimen">
+          <p id="sampleId" class="eyeline"></p>
+          <h2>盤面核對　<span id="outcome"></span></h2>
+          <div id="diagram"></div>
+          <a id="chapter" href="../">讀這張盤的十三章 →</a>
+        </section>
+      </div>
+      <section class="detail-panel">
+        <h2>逐項判準</h2>
+        <div id="evidence"></div>
+      </section>
+      <section class="detail-panel">
+        <h2>改一個出生時刻</h2>
+        <form id="picker" class="form">
+          <label
+            >公曆日期<input
+              required
+              id="date"
+              type="date"
+              min="1900-01-31"
+              max="2026-12-03" /></label
+          ><label>時刻<select id="hour"></select></label
+          ><label id="genderField"
+            >行運方向<select id="gender">
+              <option value="female">女盤</option>
+              <option value="male">男盤</option>
+            </select></label
+          ><button class="go" type="submit">重新判格</button>
+        </form>
+        <p class="setting">中州派安星 · UTC+8 · 十二時辰、兩種行運方向</p>
+        <p id="status" role="alert"></p>
+        <h3>這張盤成立的格局</h3>
+        <div id="all" class="actions"></div>
+      </section>
+      <noscript>請開啟 JavaScript，或從頁尾下載索引逐筆核對。</noscript>
+    </main>
+    <footer>
+      <a href="https://github.com/openfate-ai/ziwei-engine/tree/main/atlas">判準與重算方法</a
+      >　·　<a href="https://github.com/openfate-ai/ziwei-engine/releases/tag/patterns-v1.0.0"
+        >127 年索引下載</a
+      >　·　<a href="../LICENSES.txt">授權</a>
+    </footer>
+  </body>
+</html>

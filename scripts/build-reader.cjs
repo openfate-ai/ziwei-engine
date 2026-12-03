@@ -17,6 +17,11 @@ buildSync({
   legalComments: 'eof',
   outfile: path.join(dest, 'reader.js'),
 });
+const atlas = path.join(dest, 'atlas');
+fs.mkdirSync(atlas, { recursive: true });
+fs.copyFileSync(path.join(root, 'web/atlas.html'), path.join(atlas, 'index.html'));
+fs.copyFileSync(path.join(root, 'web/atlas.css'), path.join(atlas, 'atlas.css'));
+buildSync({entryPoints:[path.join(root,'web/atlas.cjs')],bundle:true,platform:'browser',target:'es2020',minify:true,legalComments:'eof',outfile:path.join(atlas,'atlas.js')});
 const manifest = require('../package.json');
 const notices = [fs.readFileSync(path.join(root, 'LICENSE'), 'utf8')];
 for (const dependency of Object.keys(manifest.dependencies)) {
