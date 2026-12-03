@@ -186,3 +186,27 @@ footer {
     margin-top: 16px;
   }
 }
+
+#observations > summary {
+  font: 600 1.14rem var(--serif);
+  cursor: pointer;
+  padding-block: 8px;
+}
+#observedForm label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+#observedForm select,
+#observedForm input {
+  min-height: 44px;
+  width: 100%;
+}
+#yearInput {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 12px;
+}
+#observedForm .go {
+  margin-top: 14px;
+}

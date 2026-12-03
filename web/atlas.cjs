@@ -295,6 +295,7 @@ function read(r, id) {
     b.onclick = () => route(byId.get(key), id);
     el('all').append(b);
   }
+  require('./observations.cjs').observations(chart, r);
   describe(chart, res);
   draw(chart, res);
   el('status').textContent = '';
@@ -309,7 +310,12 @@ function fromHash() {
     const q = new URLSearchParams(location.hash.slice(1)),
       given = q.get('rule'),
       r = byId.get(given || el('rule').value) || byId.get(zi ? 'three-transformations' : 'kite');
-    const id = q.get('id') || r.examples.matched || r.examples.pending || r.examples.miss;
+    const id =
+      q.get('id') ||
+      r.examples.matched ||
+      r.examples.pending ||
+      r.examples.nearMiss ||
+      r.examples.miss;
     read(r, id);
     if (given && !byId.has(given)) el('status').textContent = '查無這條規則，已顯示預設格局。';
   } catch (err) {
@@ -319,7 +325,7 @@ function fromHash() {
 el('rule').value = zi ? 'three-transformations' : 'kite';
 el('rule').onchange = () => {
   const r = byId.get(el('rule').value);
-  route(r, r.examples.matched || r.examples.pending || r.examples.miss);
+  route(r, r.examples.matched || r.examples.pending || r.examples.nearMiss || r.examples.miss);
 };
 el('picker').onsubmit = (e) => {
   e.preventDefault();

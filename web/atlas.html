@@ -39,6 +39,46 @@
           <a id="chapter" href="../">讀這張盤的十三章 →</a>
         </section>
       </div>
+      <details id="observations" class="detail-panel" hidden>
+        <summary>補上經歷，試算這一條</summary>
+        <form id="observedForm">
+          <p class="quiet">這次輸入只留在目前分頁。可填一組假設的經歷，看原條的兩種結果。</p>
+          <div id="youthInput">
+            <label
+              >少年時期是否曾有明顯挫折？<select id="youth">
+                <option value="">未提供</option>
+                <option value="yes">有</option>
+                <option value="no">無</option>
+              </select></label
+            >
+          </div>
+          <div id="yearInput">
+            <label
+              >第一年的虛歲<input id="firstAge" type="number" value="20" min="1" max="148" /></label
+            ><label
+              >第一年<select id="yearOne">
+                <option value="">未提供</option>
+                <option value="favorable">順利</option>
+                <option value="difficult">不順</option>
+              </select></label
+            ><label
+              >第二年<select id="yearTwo">
+                <option value="">未提供</option>
+                <option value="favorable">順利</option>
+                <option value="difficult">不順</option>
+              </select></label
+            ><label
+              >第三年<select id="yearThree">
+                <option value="">未提供</option>
+                <option value="favorable">順利</option>
+                <option value="difficult">不順</option>
+              </select></label
+            >
+          </div>
+          <button class="go" type="submit">帶入資料試算</button>
+        </form>
+        <p id="observedResult" role="status"></p>
+      </details>
       <section class="detail-panel">
         <h2>逐項判準</h2>
         <div id="evidence"></div>
